@@ -112,6 +112,9 @@ KOKORO_LANG = {"af": "en-us", "am": "en-us", "bf": "en-gb", "bm": "en-gb", "ef":
                "pf": "pt-br", "pm": "pt-br", "zf": "cmn", "zm": "cmn"}
 KOKORO_NONEN = ["ff_siwis", "ef_dora", "if_sara", "pf_dora", "hf_alpha", "jf_alpha", "zf_xiaobei"]
 KOKORO_ORDER = {"af": 0, "bf": 1, "am": 2, "bm": 3}
+KOKORO_GRADES = {"af_heart": "A", "af_alloy": "C", "af_aoede": "C+", "af_bella": "A-", "af_jessica": "D", "af_kore": "C+", "af_nicole": "B-", "af_nova": "C", "af_river": "D", "af_sarah": "C+", "af_sky": "C-", "am_adam": "F+", "am_echo": "D", "am_eric": "D", "am_fenrir": "C+", "am_liam": "D", "am_michael": "C+", "am_onyx": "D", "am_puck": "C+", "am_santa": "D-", "bf_alice": "D", "bf_emma": "B-", "bf_isabella": "C", "bf_lily": "D", "bm_daniel": "D", "bm_fable": "C", "bm_george": "C", "bm_lewis": "D+", "jf_alpha": "C+", "jf_gongitsune": "C", "jf_nezumi": "C-", "jf_tebukuro": "C", "jm_kumo": "C-", "zf_xiaobei": "D", "zf_xiaoni": "D", "zf_xiaoxiao": "D", "zf_xiaoyi": "D", "zm_yunjian": "D", "zm_yunxi": "D", "zm_yunxia": "D", "zm_yunyang": "D", "ef_dora": "?", "em_alex": "?", "em_santa": "?", "ff_siwis": "B-", "hf_alpha": "C", "hf_beta": "C", "hm_omega": "C", "hm_psi": "C", "if_sara": "C", "im_nicola": "C", "pf_dora": "?", "pm_alex": "?", "pm_santa": "?"}   # overall grades from hexgrad/Kokoro-82M VOICES.md ("?" = no grade listed)
+KOKORO_EXCLUDE = {"af_nicole"}   # excluded on request
+GRADE_RANK = {c: i for i, c in enumerate(["A","A-","B+","B","B-","C+","C","C-","D+","D","D-","F+","F","?"])}
 
 
 def log(*a):
@@ -442,9 +445,11 @@ def cmd_kokoro(args):
 
     head = run_helper([])[0]
     voices = head["voices"]
-    en = sorted([v for v in voices if v[:2] in ("af", "am", "bf", "bm")],
-                key=lambda v: (KOKORO_ORDER[v[:2]], v))[:20]
-    chosen = en + [v for v in KOKORO_NONEN if v in voices]
+    en = sorted([v for v in voices if v[:2] in ("af", "am", "bf", "bm") and v not in KOKORO_EXCLUDE],
+                key=lambda v: (GRADE_RANK.get(KOKORO_GRADES.get(v, "?"), 99), v))   # all English voices, best grade first
+    nonen = sorted([v for v in voices if v[:2] not in ("af", "am", "bf", "bm") and v not in KOKORO_EXCLUDE],
+                   key=lambda v: (v[:2][0] if False else KOKORO_FAM.get(v[:2], v[:2]), GRADE_RANK.get(KOKORO_GRADES.get(v, "?"), 99), v))
+    chosen = en + nonen
     log(f"kokoro: {len(voices)} voices in model, selecting {len(chosen)}")
     results = load_results()
     jobs_by_voice = {}
@@ -455,7 +460,7 @@ def cmd_kokoro(args):
                  "language": {"en-us": "English (US)", "en-gb": "English (GB)", "es": "Spanish", "fr-fr": "French",
                               "hi": "Hindi", "it": "Italian", "ja": "Japanese", "pt-br": "Portuguese (BR)",
                               "cmn": "Chinese (Mandarin)"}.get(KOKORO_LANG.get(voice[:2], "en-us"), ""),
-                 "lang": "en" if eng else KOKORO_FAM.get(voice[:2], "xx"), "quality": "v1.0 (82M)",
+                 "lang": "en" if eng else KOKORO_FAM.get(voice[:2], "xx"), "quality": "v1.0 (82M), Kokoro grade " + KOKORO_GRADES.get(voice, "?"),
                  "num_speakers": 1, "source_url": KOKORO_PAGE, "size_mb": 88.0, "approx": False,
                  "license": license_text, "license_status": classify(license_text),
                  "variants": ["plain", "tuned", "polished"] if eng else ["plain", "polished"]}
@@ -504,7 +509,7 @@ def prev_ok(results, eid):
     return bool(p and p.get("status") == "ok")
 
 
-KOKORO_FAM = {"ff": "fr", "ef": "es", "if": "it", "pf": "pt", "hf": "hi", "jf": "ja", "zf": "zh"}
+KOKORO_FAM = {"ff": "fr", "ef": "es", "em": "es", "if": "it", "im": "it", "pf": "pt", "pm": "pt", "hf": "hi", "hm": "hi", "jf": "ja", "jm": "ja", "zf": "zh", "zm": "zh"}
 
 KOKORO_HELPER = r'''
 import json, sys, time

@@ -1,0 +1,5927 @@
+{
+ "piper-en_US-lessac-high": {
+  "id": "piper-en_US-lessac-high",
+  "engine": "piper",
+  "voice": "en_US-lessac-high",
+  "voice_name": "lessac",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "high",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/lessac/high/en_US-lessac-high.onnx",
+  "cfg_key": "en/en_US/lessac/high/en_US-lessac-high.onnx.json",
+  "card_key": "en/en_US/lessac/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/lessac/high",
+  "size_mb": 113.9,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-lessac-high-plain.mp3",
+   "tuned": "piper/piper-en_US-lessac-high-tuned.mp3",
+   "polished": "piper/piper-en_US-lessac-high-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-lessac-high-plain.mp3",
+    "gen_s": 6.71,
+    "audio_s": 20.65
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-lessac-high-tuned.mp3",
+    "gen_s": 6.39,
+    "audio_s": 21.4
+   },
+   "polished": {
+    "file": "piper/piper-en_US-lessac-high-polished.mp3",
+    "gen_s": 6.83,
+    "audio_s": 21.34
+   }
+  },
+  "gen_s": 19.93,
+  "audio_s": 63.4,
+  "rtf": 0.314,
+  "status": "ok"
+ },
+ "piper-en_US-ryan-high": {
+  "id": "piper-en_US-ryan-high",
+  "engine": "piper",
+  "voice": "en_US-ryan-high",
+  "voice_name": "ryan",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "high",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/ryan/high/en_US-ryan-high.onnx",
+  "cfg_key": "en/en_US/ryan/high/en_US-ryan-high.onnx.json",
+  "card_key": "en/en_US/ryan/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ryan/high",
+  "size_mb": 120.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-ryan-high-plain.mp3",
+   "tuned": "piper/piper-en_US-ryan-high-tuned.mp3",
+   "polished": "piper/piper-en_US-ryan-high-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-ryan-high-plain.mp3",
+    "gen_s": 6.32,
+    "audio_s": 20.38
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-ryan-high-tuned.mp3",
+    "gen_s": 6.38,
+    "audio_s": 21.21
+   },
+   "polished": {
+    "file": "piper/piper-en_US-ryan-high-polished.mp3",
+    "gen_s": 6.63,
+    "audio_s": 20.92
+   }
+  },
+  "gen_s": 19.33,
+  "audio_s": 62.51,
+  "rtf": 0.309,
+  "status": "ok"
+ },
+ "piper-en_GB-cori-high": {
+  "id": "piper-en_GB-cori-high",
+  "engine": "piper",
+  "voice": "en_GB-cori-high",
+  "voice_name": "cori",
+  "speaker": null,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "high",
+  "num_speakers": 1,
+  "onnx_key": "en/en_GB/cori/high/en_GB-cori-high.onnx",
+  "cfg_key": "en/en_GB/cori/high/en_GB-cori-high.onnx.json",
+  "card_key": "en/en_GB/cori/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/cori/high",
+  "size_mb": 114.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-cori-high-plain.mp3",
+   "tuned": "piper/piper-en_GB-cori-high-tuned.mp3",
+   "polished": "piper/piper-en_GB-cori-high-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-cori-high-plain.mp3",
+    "gen_s": 6.98,
+    "audio_s": 22.37
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-cori-high-tuned.mp3",
+    "gen_s": 6.72,
+    "audio_s": 22.22
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-cori-high-polished.mp3",
+    "gen_s": 7.03,
+    "audio_s": 22.0
+   }
+  },
+  "gen_s": 20.73,
+  "audio_s": 66.6,
+  "rtf": 0.311,
+  "status": "ok"
+ },
+ "piper-en_US-libritts-high-s0": {
+  "id": "piper-en_US-libritts-high-s0",
+  "engine": "piper",
+  "voice": "en_US-libritts-high",
+  "voice_name": "libritts",
+  "speaker": 0,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "high",
+  "num_speakers": 904,
+  "onnx_key": "en/en_US/libritts/high/en_US-libritts-high.onnx",
+  "cfg_key": "en/en_US/libritts/high/en_US-libritts-high.onnx.json",
+  "card_key": "en/en_US/libritts/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts/high",
+  "size_mb": 136.7,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-libritts-high-s0-plain.mp3",
+   "tuned": "piper/piper-en_US-libritts-high-s0-tuned.mp3",
+   "polished": "piper/piper-en_US-libritts-high-s0-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-libritts-high-s0-plain.mp3",
+    "gen_s": 6.9,
+    "audio_s": 22.19
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-libritts-high-s0-tuned.mp3",
+    "gen_s": 6.92,
+    "audio_s": 22.4
+   },
+   "polished": {
+    "file": "piper/piper-en_US-libritts-high-s0-polished.mp3",
+    "gen_s": 7.06,
+    "audio_s": 22.16
+   }
+  },
+  "gen_s": 20.88,
+  "audio_s": 66.74,
+  "rtf": 0.313,
+  "status": "ok"
+ },
+ "piper-en_US-libritts-high-s1": {
+  "id": "piper-en_US-libritts-high-s1",
+  "engine": "piper",
+  "voice": "en_US-libritts-high",
+  "voice_name": "libritts",
+  "speaker": 1,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "high",
+  "num_speakers": 904,
+  "onnx_key": "en/en_US/libritts/high/en_US-libritts-high.onnx",
+  "cfg_key": "en/en_US/libritts/high/en_US-libritts-high.onnx.json",
+  "card_key": "en/en_US/libritts/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts/high",
+  "size_mb": 136.7,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-libritts-high-s1-plain.mp3",
+   "tuned": "piper/piper-en_US-libritts-high-s1-tuned.mp3",
+   "polished": "piper/piper-en_US-libritts-high-s1-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-libritts-high-s1-plain.mp3",
+    "gen_s": 6.72,
+    "audio_s": 21.4
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-libritts-high-s1-tuned.mp3",
+    "gen_s": 6.68,
+    "audio_s": 22.32
+   },
+   "polished": {
+    "file": "piper/piper-en_US-libritts-high-s1-polished.mp3",
+    "gen_s": 7.03,
+    "audio_s": 22.25
+   }
+  },
+  "gen_s": 20.43,
+  "audio_s": 65.96,
+  "rtf": 0.31,
+  "status": "ok"
+ },
+ "piper-en_US-libritts-high-s2": {
+  "id": "piper-en_US-libritts-high-s2",
+  "engine": "piper",
+  "voice": "en_US-libritts-high",
+  "voice_name": "libritts",
+  "speaker": 2,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "high",
+  "num_speakers": 904,
+  "onnx_key": "en/en_US/libritts/high/en_US-libritts-high.onnx",
+  "cfg_key": "en/en_US/libritts/high/en_US-libritts-high.onnx.json",
+  "card_key": "en/en_US/libritts/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts/high",
+  "size_mb": 136.7,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-libritts-high-s2-plain.mp3",
+   "tuned": "piper/piper-en_US-libritts-high-s2-tuned.mp3",
+   "polished": "piper/piper-en_US-libritts-high-s2-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-libritts-high-s2-plain.mp3",
+    "gen_s": 6.26,
+    "audio_s": 20.07
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-libritts-high-s2-tuned.mp3",
+    "gen_s": 6.18,
+    "audio_s": 20.45
+   },
+   "polished": {
+    "file": "piper/piper-en_US-libritts-high-s2-polished.mp3",
+    "gen_s": 6.37,
+    "audio_s": 20.09
+   }
+  },
+  "gen_s": 18.81,
+  "audio_s": 60.61,
+  "rtf": 0.31,
+  "status": "ok"
+ },
+ "piper-en_US-ljspeech-high": {
+  "id": "piper-en_US-ljspeech-high",
+  "engine": "piper",
+  "voice": "en_US-ljspeech-high",
+  "voice_name": "ljspeech",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "high",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/ljspeech/high/en_US-ljspeech-high.onnx",
+  "cfg_key": "en/en_US/ljspeech/high/en_US-ljspeech-high.onnx.json",
+  "card_key": "en/en_US/ljspeech/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ljspeech/high",
+  "size_mb": 114.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-ljspeech-high-plain.mp3",
+   "tuned": "piper/piper-en_US-ljspeech-high-tuned.mp3",
+   "polished": "piper/piper-en_US-ljspeech-high-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-ljspeech-high-plain.mp3",
+    "gen_s": 7.58,
+    "audio_s": 24.54
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-ljspeech-high-tuned.mp3",
+    "gen_s": 7.87,
+    "audio_s": 25.55
+   },
+   "polished": {
+    "file": "piper/piper-en_US-ljspeech-high-polished.mp3",
+    "gen_s": 8.03,
+    "audio_s": 25.41
+   }
+  },
+  "gen_s": 23.49,
+  "audio_s": 75.49,
+  "rtf": 0.311,
+  "status": "ok"
+ },
+ "piper-en_US-lessac-medium": {
+  "id": "piper-en_US-lessac-medium",
+  "engine": "piper",
+  "voice": "en_US-lessac-medium",
+  "voice_name": "lessac",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/lessac/medium/en_US-lessac-medium.onnx",
+  "cfg_key": "en/en_US/lessac/medium/en_US-lessac-medium.onnx.json",
+  "card_key": "en/en_US/lessac/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/lessac/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-lessac-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-lessac-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-lessac-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-lessac-medium-plain.mp3",
+    "gen_s": 1.37,
+    "audio_s": 21.29
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-lessac-medium-tuned.mp3",
+    "gen_s": 1.36,
+    "audio_s": 20.98
+   },
+   "polished": {
+    "file": "piper/piper-en_US-lessac-medium-polished.mp3",
+    "gen_s": 1.71,
+    "audio_s": 21.1
+   }
+  },
+  "gen_s": 4.43,
+  "audio_s": 63.37,
+  "rtf": 0.07,
+  "status": "ok"
+ },
+ "piper-en_US-ryan-medium": {
+  "id": "piper-en_US-ryan-medium",
+  "engine": "piper",
+  "voice": "en_US-ryan-medium",
+  "voice_name": "ryan",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/ryan/medium/en_US-ryan-medium.onnx",
+  "cfg_key": "en/en_US/ryan/medium/en_US-ryan-medium.onnx.json",
+  "card_key": "en/en_US/ryan/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ryan/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-ryan-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-ryan-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-ryan-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-ryan-medium-plain.mp3",
+    "gen_s": 1.42,
+    "audio_s": 19.63
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-ryan-medium-tuned.mp3",
+    "gen_s": 1.43,
+    "audio_s": 20.82
+   },
+   "polished": {
+    "file": "piper/piper-en_US-ryan-medium-polished.mp3",
+    "gen_s": 1.71,
+    "audio_s": 21.01
+   }
+  },
+  "gen_s": 4.56,
+  "audio_s": 61.46,
+  "rtf": 0.074,
+  "status": "ok"
+ },
+ "piper-en_US-amy-medium": {
+  "id": "piper-en_US-amy-medium",
+  "engine": "piper",
+  "voice": "en_US-amy-medium",
+  "voice_name": "amy",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/amy/medium/en_US-amy-medium.onnx",
+  "cfg_key": "en/en_US/amy/medium/en_US-amy-medium.onnx.json",
+  "card_key": "en/en_US/amy/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/amy/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-amy-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-amy-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-amy-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-amy-medium-plain.mp3",
+    "gen_s": 1.49,
+    "audio_s": 23.07
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-amy-medium-tuned.mp3",
+    "gen_s": 1.48,
+    "audio_s": 24.43
+   },
+   "polished": {
+    "file": "piper/piper-en_US-amy-medium-polished.mp3",
+    "gen_s": 1.93,
+    "audio_s": 24.44
+   }
+  },
+  "gen_s": 4.9,
+  "audio_s": 71.94,
+  "rtf": 0.068,
+  "status": "ok"
+ },
+ "piper-en_GB-alba-medium": {
+  "id": "piper-en_GB-alba-medium",
+  "engine": "piper",
+  "voice": "en_GB-alba-medium",
+  "voice_name": "alba",
+  "speaker": null,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_GB/alba/medium/en_GB-alba-medium.onnx",
+  "cfg_key": "en/en_GB/alba/medium/en_GB-alba-medium.onnx.json",
+  "card_key": "en/en_GB/alba/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/alba/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-alba-medium-plain.mp3",
+   "tuned": "piper/piper-en_GB-alba-medium-tuned.mp3",
+   "polished": "piper/piper-en_GB-alba-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-alba-medium-plain.mp3",
+    "gen_s": 1.57,
+    "audio_s": 23.81
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-alba-medium-tuned.mp3",
+    "gen_s": 1.55,
+    "audio_s": 24.42
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-alba-medium-polished.mp3",
+    "gen_s": 1.95,
+    "audio_s": 24.76
+   }
+  },
+  "gen_s": 5.07,
+  "audio_s": 72.99,
+  "rtf": 0.069,
+  "status": "ok"
+ },
+ "piper-en_GB-jenny_dioco-medium": {
+  "id": "piper-en_GB-jenny_dioco-medium",
+  "engine": "piper",
+  "voice": "en_GB-jenny_dioco-medium",
+  "voice_name": "jenny_dioco",
+  "speaker": null,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_GB/jenny_dioco/medium/en_GB-jenny_dioco-medium.onnx",
+  "cfg_key": "en/en_GB/jenny_dioco/medium/en_GB-jenny_dioco-medium.onnx.json",
+  "card_key": "en/en_GB/jenny_dioco/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/jenny_dioco/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-jenny_dioco-medium-plain.mp3",
+   "tuned": "piper/piper-en_GB-jenny_dioco-medium-tuned.mp3",
+   "polished": "piper/piper-en_GB-jenny_dioco-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-jenny_dioco-medium-plain.mp3",
+    "gen_s": 1.57,
+    "audio_s": 24.47
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-jenny_dioco-medium-tuned.mp3",
+    "gen_s": 1.7,
+    "audio_s": 25.08
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-jenny_dioco-medium-polished.mp3",
+    "gen_s": 2.0,
+    "audio_s": 26.2
+   }
+  },
+  "gen_s": 5.27,
+  "audio_s": 75.75,
+  "rtf": 0.07,
+  "status": "ok"
+ },
+ "piper-en_GB-cori-medium": {
+  "id": "piper-en_GB-cori-medium",
+  "engine": "piper",
+  "voice": "en_GB-cori-medium",
+  "voice_name": "cori",
+  "speaker": null,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_GB/cori/medium/en_GB-cori-medium.onnx",
+  "cfg_key": "en/en_GB/cori/medium/en_GB-cori-medium.onnx.json",
+  "card_key": "en/en_GB/cori/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/cori/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-cori-medium-plain.mp3",
+   "tuned": "piper/piper-en_GB-cori-medium-tuned.mp3",
+   "polished": "piper/piper-en_GB-cori-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-cori-medium-plain.mp3",
+    "gen_s": 1.48,
+    "audio_s": 22.84
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-cori-medium-tuned.mp3",
+    "gen_s": 1.48,
+    "audio_s": 23.75
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-cori-medium-polished.mp3",
+    "gen_s": 1.83,
+    "audio_s": 23.72
+   }
+  },
+  "gen_s": 4.79,
+  "audio_s": 70.31,
+  "rtf": 0.068,
+  "status": "ok"
+ },
+ "piper-en_GB-northern_english_male-medium": {
+  "id": "piper-en_GB-northern_english_male-medium",
+  "engine": "piper",
+  "voice": "en_GB-northern_english_male-medium",
+  "voice_name": "northern_english_male",
+  "speaker": null,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_GB/northern_english_male/medium/en_GB-northern_english_male-medium.onnx",
+  "cfg_key": "en/en_GB/northern_english_male/medium/en_GB-northern_english_male-medium.onnx.json",
+  "card_key": "en/en_GB/northern_english_male/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/northern_english_male/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-northern_english_male-medium-plain.mp3",
+   "tuned": "piper/piper-en_GB-northern_english_male-medium-tuned.mp3",
+   "polished": "piper/piper-en_GB-northern_english_male-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-northern_english_male-medium-plain.mp3",
+    "gen_s": 1.36,
+    "audio_s": 19.02
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-northern_english_male-medium-tuned.mp3",
+    "gen_s": 1.39,
+    "audio_s": 20.02
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-northern_english_male-medium-polished.mp3",
+    "gen_s": 1.74,
+    "audio_s": 20.54
+   }
+  },
+  "gen_s": 4.49,
+  "audio_s": 59.58,
+  "rtf": 0.075,
+  "status": "ok"
+ },
+ "piper-en_US-hfc_female-medium": {
+  "id": "piper-en_US-hfc_female-medium",
+  "engine": "piper",
+  "voice": "en_US-hfc_female-medium",
+  "voice_name": "hfc_female",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/hfc_female/medium/en_US-hfc_female-medium.onnx",
+  "cfg_key": "en/en_US/hfc_female/medium/en_US-hfc_female-medium.onnx.json",
+  "card_key": "en/en_US/hfc_female/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/hfc_female/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-hfc_female-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-hfc_female-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-hfc_female-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-hfc_female-medium-plain.mp3",
+    "gen_s": 1.44,
+    "audio_s": 21.75
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-hfc_female-medium-tuned.mp3",
+    "gen_s": 1.49,
+    "audio_s": 22.72
+   },
+   "polished": {
+    "file": "piper/piper-en_US-hfc_female-medium-polished.mp3",
+    "gen_s": 1.88,
+    "audio_s": 23.1
+   }
+  },
+  "gen_s": 4.81,
+  "audio_s": 67.57,
+  "rtf": 0.071,
+  "status": "ok"
+ },
+ "piper-en_US-hfc_male-medium": {
+  "id": "piper-en_US-hfc_male-medium",
+  "engine": "piper",
+  "voice": "en_US-hfc_male-medium",
+  "voice_name": "hfc_male",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/hfc_male/medium/en_US-hfc_male-medium.onnx",
+  "cfg_key": "en/en_US/hfc_male/medium/en_US-hfc_male-medium.onnx.json",
+  "card_key": "en/en_US/hfc_male/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/hfc_male/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-hfc_male-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-hfc_male-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-hfc_male-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-hfc_male-medium-plain.mp3",
+    "gen_s": 1.57,
+    "audio_s": 22.7
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-hfc_male-medium-tuned.mp3",
+    "gen_s": 1.57,
+    "audio_s": 23.87
+   },
+   "polished": {
+    "file": "piper/piper-en_US-hfc_male-medium-polished.mp3",
+    "gen_s": 1.9,
+    "audio_s": 23.73
+   }
+  },
+  "gen_s": 5.04,
+  "audio_s": 70.31,
+  "rtf": 0.072,
+  "status": "ok"
+ },
+ "piper-en_US-joe-medium": {
+  "id": "piper-en_US-joe-medium",
+  "engine": "piper",
+  "voice": "en_US-joe-medium",
+  "voice_name": "joe",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/joe/medium/en_US-joe-medium.onnx",
+  "cfg_key": "en/en_US/joe/medium/en_US-joe-medium.onnx.json",
+  "card_key": "en/en_US/joe/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/joe/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-joe-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-joe-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-joe-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-joe-medium-plain.mp3",
+    "gen_s": 1.47,
+    "audio_s": 21.91
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-joe-medium-tuned.mp3",
+    "gen_s": 1.48,
+    "audio_s": 23.08
+   },
+   "polished": {
+    "file": "piper/piper-en_US-joe-medium-polished.mp3",
+    "gen_s": 1.89,
+    "audio_s": 23.03
+   }
+  },
+  "gen_s": 4.83,
+  "audio_s": 68.02,
+  "rtf": 0.071,
+  "status": "ok"
+ },
+ "piper-en_US-kusal-medium": {
+  "id": "piper-en_US-kusal-medium",
+  "engine": "piper",
+  "voice": "en_US-kusal-medium",
+  "voice_name": "kusal",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/kusal/medium/en_US-kusal-medium.onnx",
+  "cfg_key": "en/en_US/kusal/medium/en_US-kusal-medium.onnx.json",
+  "card_key": "en/en_US/kusal/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/kusal/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-kusal-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-kusal-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-kusal-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-kusal-medium-plain.mp3",
+    "gen_s": 1.39,
+    "audio_s": 19.89
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-kusal-medium-tuned.mp3",
+    "gen_s": 1.48,
+    "audio_s": 22.39
+   },
+   "polished": {
+    "file": "piper/piper-en_US-kusal-medium-polished.mp3",
+    "gen_s": 1.81,
+    "audio_s": 22.09
+   }
+  },
+  "gen_s": 4.68,
+  "audio_s": 64.36,
+  "rtf": 0.073,
+  "status": "ok"
+ },
+ "piper-en_US-sam-medium": {
+  "id": "piper-en_US-sam-medium",
+  "engine": "piper",
+  "voice": "en_US-sam-medium",
+  "voice_name": "sam",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/sam/medium/en_US-sam-medium.onnx",
+  "cfg_key": "en/en_US/sam/medium/en_US-sam-medium.onnx.json",
+  "card_key": "en/en_US/sam/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/sam/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-sam-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-sam-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-sam-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-sam-medium-plain.mp3",
+    "gen_s": 1.61,
+    "audio_s": 26.01
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-sam-medium-tuned.mp3",
+    "gen_s": 1.66,
+    "audio_s": 27.08
+   },
+   "polished": {
+    "file": "piper/piper-en_US-sam-medium-polished.mp3",
+    "gen_s": 2.09,
+    "audio_s": 27.38
+   }
+  },
+  "gen_s": 5.36,
+  "audio_s": 80.46,
+  "rtf": 0.067,
+  "status": "ok"
+ },
+ "piper-en_US-norman-medium": {
+  "id": "piper-en_US-norman-medium",
+  "engine": "piper",
+  "voice": "en_US-norman-medium",
+  "voice_name": "norman",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/norman/medium/en_US-norman-medium.onnx",
+  "cfg_key": "en/en_US/norman/medium/en_US-norman-medium.onnx.json",
+  "card_key": "en/en_US/norman/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/norman/medium",
+  "size_mb": 63.5,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-norman-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-norman-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-norman-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-norman-medium-plain.mp3",
+    "gen_s": 1.7,
+    "audio_s": 22.59
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-norman-medium-tuned.mp3",
+    "gen_s": 1.63,
+    "audio_s": 21.97
+   },
+   "polished": {
+    "file": "piper/piper-en_US-norman-medium-polished.mp3",
+    "gen_s": 2.02,
+    "audio_s": 21.53
+   }
+  },
+  "gen_s": 5.34,
+  "audio_s": 66.09,
+  "rtf": 0.081,
+  "status": "ok"
+ },
+ "piper-en_US-danny-medium": {
+  "id": "piper-en_US-danny-medium",
+  "engine": "piper",
+  "voice": "en_US-danny-medium",
+  "voice_name": "danny",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/danny/medium/en_US-danny-medium.onnx",
+  "cfg_key": "en/en_US/danny/medium/en_US-danny-medium.onnx.json",
+  "card_key": "en/en_US/danny/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/danny/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-danny-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-danny-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-danny-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-danny-medium-plain.mp3",
+    "gen_s": 1.46,
+    "audio_s": 21.13
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-danny-medium-tuned.mp3",
+    "gen_s": 1.47,
+    "audio_s": 22.26
+   },
+   "polished": {
+    "file": "piper/piper-en_US-danny-medium-polished.mp3",
+    "gen_s": 1.81,
+    "audio_s": 22.33
+   }
+  },
+  "gen_s": 4.73,
+  "audio_s": 65.72,
+  "rtf": 0.072,
+  "status": "ok"
+ },
+ "piper-en_US-bryce-medium": {
+  "id": "piper-en_US-bryce-medium",
+  "engine": "piper",
+  "voice": "en_US-bryce-medium",
+  "voice_name": "bryce",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/bryce/medium/en_US-bryce-medium.onnx",
+  "cfg_key": "en/en_US/bryce/medium/en_US-bryce-medium.onnx.json",
+  "card_key": "en/en_US/bryce/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/bryce/medium",
+  "size_mb": 63.5,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-bryce-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-bryce-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-bryce-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-bryce-medium-plain.mp3",
+    "gen_s": 1.88,
+    "audio_s": 27.96
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-bryce-medium-tuned.mp3",
+    "gen_s": 1.88,
+    "audio_s": 29.36
+   },
+   "polished": {
+    "file": "piper/piper-en_US-bryce-medium-polished.mp3",
+    "gen_s": 2.39,
+    "audio_s": 29.06
+   }
+  },
+  "gen_s": 6.16,
+  "audio_s": 86.38,
+  "rtf": 0.071,
+  "status": "ok"
+ },
+ "piper-en_US-john-medium": {
+  "id": "piper-en_US-john-medium",
+  "engine": "piper",
+  "voice": "en_US-john-medium",
+  "voice_name": "john",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/john/medium/en_US-john-medium.onnx",
+  "cfg_key": "en/en_US/john/medium/en_US-john-medium.onnx.json",
+  "card_key": "en/en_US/john/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/john/medium",
+  "size_mb": 63.5,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-john-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-john-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-john-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-john-medium-plain.mp3",
+    "gen_s": 1.75,
+    "audio_s": 24.67
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-john-medium-tuned.mp3",
+    "gen_s": 1.72,
+    "audio_s": 25.63
+   },
+   "polished": {
+    "file": "piper/piper-en_US-john-medium-polished.mp3",
+    "gen_s": 2.17,
+    "audio_s": 25.66
+   }
+  },
+  "gen_s": 5.64,
+  "audio_s": 75.96,
+  "rtf": 0.074,
+  "status": "ok"
+ },
+ "piper-en_US-kathleen-medium": {
+  "id": "piper-en_US-kathleen-medium",
+  "engine": "piper",
+  "voice": "en_US-kathleen-medium",
+  "voice_name": "kathleen",
+  "speaker": null,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_US/kathleen/medium/en_US-kathleen-medium.onnx",
+  "cfg_key": "en/en_US/kathleen/medium/en_US-kathleen-medium.onnx.json",
+  "card_key": "en/en_US/kathleen/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/kathleen/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-kathleen-medium-plain.mp3",
+   "tuned": "piper/piper-en_US-kathleen-medium-tuned.mp3",
+   "polished": "piper/piper-en_US-kathleen-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-kathleen-medium-plain.mp3",
+    "gen_s": 1.59,
+    "audio_s": 21.73
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-kathleen-medium-tuned.mp3",
+    "gen_s": 1.47,
+    "audio_s": 22.45
+   },
+   "polished": {
+    "file": "piper/piper-en_US-kathleen-medium-polished.mp3",
+    "gen_s": 2.0,
+    "audio_s": 22.65
+   }
+  },
+  "gen_s": 5.06,
+  "audio_s": 66.83,
+  "rtf": 0.076,
+  "status": "ok"
+ },
+ "piper-en_GB-alan-medium": {
+  "id": "piper-en_GB-alan-medium",
+  "engine": "piper",
+  "voice": "en_GB-alan-medium",
+  "voice_name": "alan",
+  "speaker": null,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "en/en_GB/alan/medium/en_GB-alan-medium.onnx",
+  "cfg_key": "en/en_GB/alan/medium/en_GB-alan-medium.onnx.json",
+  "card_key": "en/en_GB/alan/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/alan/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-alan-medium-plain.mp3",
+   "tuned": "piper/piper-en_GB-alan-medium-tuned.mp3",
+   "polished": "piper/piper-en_GB-alan-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-alan-medium-plain.mp3",
+    "gen_s": 1.66,
+    "audio_s": 26.41
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-alan-medium-tuned.mp3",
+    "gen_s": 1.71,
+    "audio_s": 27.61
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-alan-medium-polished.mp3",
+    "gen_s": 2.3,
+    "audio_s": 27.36
+   }
+  },
+  "gen_s": 5.67,
+  "audio_s": 81.38,
+  "rtf": 0.07,
+  "status": "ok"
+ },
+ "piper-en_US-arctic-medium-s0": {
+  "id": "piper-en_US-arctic-medium-s0",
+  "engine": "piper",
+  "voice": "en_US-arctic-medium",
+  "voice_name": "arctic",
+  "speaker": 0,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 18,
+  "onnx_key": "en/en_US/arctic/medium/en_US-arctic-medium.onnx",
+  "cfg_key": "en/en_US/arctic/medium/en_US-arctic-medium.onnx.json",
+  "card_key": "en/en_US/arctic/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/arctic/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-arctic-medium-s0-plain.mp3",
+   "tuned": "piper/piper-en_US-arctic-medium-s0-tuned.mp3",
+   "polished": "piper/piper-en_US-arctic-medium-s0-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-arctic-medium-s0-plain.mp3",
+    "gen_s": 1.57,
+    "audio_s": 20.33
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-arctic-medium-s0-tuned.mp3",
+    "gen_s": 1.5,
+    "audio_s": 21.7
+   },
+   "polished": {
+    "file": "piper/piper-en_US-arctic-medium-s0-polished.mp3",
+    "gen_s": 1.84,
+    "audio_s": 21.57
+   }
+  },
+  "gen_s": 4.91,
+  "audio_s": 63.61,
+  "rtf": 0.077,
+  "status": "ok"
+ },
+ "piper-en_US-arctic-medium-s1": {
+  "id": "piper-en_US-arctic-medium-s1",
+  "engine": "piper",
+  "voice": "en_US-arctic-medium",
+  "voice_name": "arctic",
+  "speaker": 1,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 18,
+  "onnx_key": "en/en_US/arctic/medium/en_US-arctic-medium.onnx",
+  "cfg_key": "en/en_US/arctic/medium/en_US-arctic-medium.onnx.json",
+  "card_key": "en/en_US/arctic/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/arctic/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-arctic-medium-s1-plain.mp3",
+   "tuned": "piper/piper-en_US-arctic-medium-s1-tuned.mp3",
+   "polished": "piper/piper-en_US-arctic-medium-s1-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-arctic-medium-s1-plain.mp3",
+    "gen_s": 1.62,
+    "audio_s": 24.59
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-arctic-medium-s1-tuned.mp3",
+    "gen_s": 1.64,
+    "audio_s": 25.67
+   },
+   "polished": {
+    "file": "piper/piper-en_US-arctic-medium-s1-polished.mp3",
+    "gen_s": 2.11,
+    "audio_s": 26.07
+   }
+  },
+  "gen_s": 5.37,
+  "audio_s": 76.33,
+  "rtf": 0.07,
+  "status": "ok"
+ },
+ "piper-en_US-arctic-medium-s2": {
+  "id": "piper-en_US-arctic-medium-s2",
+  "engine": "piper",
+  "voice": "en_US-arctic-medium",
+  "voice_name": "arctic",
+  "speaker": 2,
+  "language_code": "en_US",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 18,
+  "onnx_key": "en/en_US/arctic/medium/en_US-arctic-medium.onnx",
+  "cfg_key": "en/en_US/arctic/medium/en_US-arctic-medium.onnx.json",
+  "card_key": "en/en_US/arctic/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/arctic/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_US-arctic-medium-s2-plain.mp3",
+   "tuned": "piper/piper-en_US-arctic-medium-s2-tuned.mp3",
+   "polished": "piper/piper-en_US-arctic-medium-s2-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_US-arctic-medium-s2-plain.mp3",
+    "gen_s": 1.44,
+    "audio_s": 20.51
+   },
+   "tuned": {
+    "file": "piper/piper-en_US-arctic-medium-s2-tuned.mp3",
+    "gen_s": 1.47,
+    "audio_s": 21.71
+   },
+   "polished": {
+    "file": "piper/piper-en_US-arctic-medium-s2-polished.mp3",
+    "gen_s": 1.79,
+    "audio_s": 21.61
+   }
+  },
+  "gen_s": 4.69,
+  "audio_s": 63.84,
+  "rtf": 0.074,
+  "status": "ok"
+ },
+ "piper-en_GB-aru-medium-s0": {
+  "id": "piper-en_GB-aru-medium-s0",
+  "engine": "piper",
+  "voice": "en_GB-aru-medium",
+  "voice_name": "aru",
+  "speaker": 0,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 12,
+  "onnx_key": "en/en_GB/aru/medium/en_GB-aru-medium.onnx",
+  "cfg_key": "en/en_GB/aru/medium/en_GB-aru-medium.onnx.json",
+  "card_key": "en/en_GB/aru/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/aru/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-aru-medium-s0-plain.mp3",
+   "tuned": "piper/piper-en_GB-aru-medium-s0-tuned.mp3",
+   "polished": "piper/piper-en_GB-aru-medium-s0-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-aru-medium-s0-plain.mp3",
+    "gen_s": 1.65,
+    "audio_s": 24.74
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-aru-medium-s0-tuned.mp3",
+    "gen_s": 1.59,
+    "audio_s": 25.56
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-aru-medium-s0-polished.mp3",
+    "gen_s": 2.07,
+    "audio_s": 25.7
+   }
+  },
+  "gen_s": 5.31,
+  "audio_s": 75.99,
+  "rtf": 0.07,
+  "status": "ok"
+ },
+ "piper-en_GB-aru-medium-s1": {
+  "id": "piper-en_GB-aru-medium-s1",
+  "engine": "piper",
+  "voice": "en_GB-aru-medium",
+  "voice_name": "aru",
+  "speaker": 1,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 12,
+  "onnx_key": "en/en_GB/aru/medium/en_GB-aru-medium.onnx",
+  "cfg_key": "en/en_GB/aru/medium/en_GB-aru-medium.onnx.json",
+  "card_key": "en/en_GB/aru/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/aru/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-aru-medium-s1-plain.mp3",
+   "tuned": "piper/piper-en_GB-aru-medium-s1-tuned.mp3",
+   "polished": "piper/piper-en_GB-aru-medium-s1-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-aru-medium-s1-plain.mp3",
+    "gen_s": 1.39,
+    "audio_s": 19.74
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-aru-medium-s1-tuned.mp3",
+    "gen_s": 1.39,
+    "audio_s": 20.27
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-aru-medium-s1-polished.mp3",
+    "gen_s": 1.83,
+    "audio_s": 20.39
+   }
+  },
+  "gen_s": 4.61,
+  "audio_s": 60.4,
+  "rtf": 0.076,
+  "status": "ok"
+ },
+ "piper-en_GB-aru-medium-s2": {
+  "id": "piper-en_GB-aru-medium-s2",
+  "engine": "piper",
+  "voice": "en_GB-aru-medium",
+  "voice_name": "aru",
+  "speaker": 2,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 12,
+  "onnx_key": "en/en_GB/aru/medium/en_GB-aru-medium.onnx",
+  "cfg_key": "en/en_GB/aru/medium/en_GB-aru-medium.onnx.json",
+  "card_key": "en/en_GB/aru/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/aru/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-aru-medium-s2-plain.mp3",
+   "tuned": "piper/piper-en_GB-aru-medium-s2-tuned.mp3",
+   "polished": "piper/piper-en_GB-aru-medium-s2-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-aru-medium-s2-plain.mp3",
+    "gen_s": 1.32,
+    "audio_s": 17.4
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-aru-medium-s2-tuned.mp3",
+    "gen_s": 1.36,
+    "audio_s": 18.85
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-aru-medium-s2-polished.mp3",
+    "gen_s": 1.63,
+    "audio_s": 18.39
+   }
+  },
+  "gen_s": 4.31,
+  "audio_s": 54.64,
+  "rtf": 0.079,
+  "status": "ok"
+ },
+ "piper-en_GB-semaine-medium-s0": {
+  "id": "piper-en_GB-semaine-medium-s0",
+  "engine": "piper",
+  "voice": "en_GB-semaine-medium",
+  "voice_name": "semaine",
+  "speaker": 0,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 4,
+  "onnx_key": "en/en_GB/semaine/medium/en_GB-semaine-medium.onnx",
+  "cfg_key": "en/en_GB/semaine/medium/en_GB-semaine-medium.onnx.json",
+  "card_key": "en/en_GB/semaine/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/semaine/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-semaine-medium-s0-plain.mp3",
+   "tuned": "piper/piper-en_GB-semaine-medium-s0-tuned.mp3",
+   "polished": "piper/piper-en_GB-semaine-medium-s0-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-semaine-medium-s0-plain.mp3",
+    "gen_s": 1.52,
+    "audio_s": 21.97
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-semaine-medium-s0-tuned.mp3",
+    "gen_s": 1.49,
+    "audio_s": 22.14
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-semaine-medium-s0-polished.mp3",
+    "gen_s": 1.93,
+    "audio_s": 22.96
+   }
+  },
+  "gen_s": 4.94,
+  "audio_s": 67.07,
+  "rtf": 0.074,
+  "status": "ok"
+ },
+ "piper-en_GB-semaine-medium-s1": {
+  "id": "piper-en_GB-semaine-medium-s1",
+  "engine": "piper",
+  "voice": "en_GB-semaine-medium",
+  "voice_name": "semaine",
+  "speaker": 1,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 4,
+  "onnx_key": "en/en_GB/semaine/medium/en_GB-semaine-medium.onnx",
+  "cfg_key": "en/en_GB/semaine/medium/en_GB-semaine-medium.onnx.json",
+  "card_key": "en/en_GB/semaine/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/semaine/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-semaine-medium-s1-plain.mp3",
+   "tuned": "piper/piper-en_GB-semaine-medium-s1-tuned.mp3",
+   "polished": "piper/piper-en_GB-semaine-medium-s1-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-semaine-medium-s1-plain.mp3",
+    "gen_s": 1.49,
+    "audio_s": 21.52
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-semaine-medium-s1-tuned.mp3",
+    "gen_s": 1.51,
+    "audio_s": 22.84
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-semaine-medium-s1-polished.mp3",
+    "gen_s": 1.91,
+    "audio_s": 22.6
+   }
+  },
+  "gen_s": 4.91,
+  "audio_s": 66.96,
+  "rtf": 0.073,
+  "status": "ok"
+ },
+ "piper-en_GB-semaine-medium-s2": {
+  "id": "piper-en_GB-semaine-medium-s2",
+  "engine": "piper",
+  "voice": "en_GB-semaine-medium",
+  "voice_name": "semaine",
+  "speaker": 2,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 4,
+  "onnx_key": "en/en_GB/semaine/medium/en_GB-semaine-medium.onnx",
+  "cfg_key": "en/en_GB/semaine/medium/en_GB-semaine-medium.onnx.json",
+  "card_key": "en/en_GB/semaine/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/semaine/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-semaine-medium-s2-plain.mp3",
+   "tuned": "piper/piper-en_GB-semaine-medium-s2-tuned.mp3",
+   "polished": "piper/piper-en_GB-semaine-medium-s2-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-semaine-medium-s2-plain.mp3",
+    "gen_s": 1.64,
+    "audio_s": 25.53
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-semaine-medium-s2-tuned.mp3",
+    "gen_s": 1.64,
+    "audio_s": 26.71
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-semaine-medium-s2-polished.mp3",
+    "gen_s": 2.16,
+    "audio_s": 27.37
+   }
+  },
+  "gen_s": 5.44,
+  "audio_s": 79.6,
+  "rtf": 0.068,
+  "status": "ok"
+ },
+ "piper-en_GB-southern_english_female-medium-s0": {
+  "id": "piper-en_GB-southern_english_female-medium-s0",
+  "engine": "piper",
+  "voice": "en_GB-southern_english_female-medium",
+  "voice_name": "southern_english_female",
+  "speaker": 0,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 28,
+  "onnx_key": "en/en_GB/southern_english_female/medium/en_GB-southern_english_female-medium.onnx",
+  "cfg_key": "en/en_GB/southern_english_female/medium/en_GB-southern_english_female-medium.onnx.json",
+  "card_key": "en/en_GB/southern_english_female/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/southern_english_female/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-southern_english_female-medium-s0-plain.mp3",
+   "tuned": "piper/piper-en_GB-southern_english_female-medium-s0-tuned.mp3",
+   "polished": "piper/piper-en_GB-southern_english_female-medium-s0-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-southern_english_female-medium-s0-plain.mp3",
+    "gen_s": 1.47,
+    "audio_s": 21.22
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-southern_english_female-medium-s0-tuned.mp3",
+    "gen_s": 1.43,
+    "audio_s": 21.38
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-southern_english_female-medium-s0-polished.mp3",
+    "gen_s": 1.85,
+    "audio_s": 22.5
+   }
+  },
+  "gen_s": 4.75,
+  "audio_s": 65.1,
+  "rtf": 0.073,
+  "status": "ok"
+ },
+ "piper-en_GB-southern_english_female-medium-s1": {
+  "id": "piper-en_GB-southern_english_female-medium-s1",
+  "engine": "piper",
+  "voice": "en_GB-southern_english_female-medium",
+  "voice_name": "southern_english_female",
+  "speaker": 1,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 28,
+  "onnx_key": "en/en_GB/southern_english_female/medium/en_GB-southern_english_female-medium.onnx",
+  "cfg_key": "en/en_GB/southern_english_female/medium/en_GB-southern_english_female-medium.onnx.json",
+  "card_key": "en/en_GB/southern_english_female/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/southern_english_female/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-southern_english_female-medium-s1-plain.mp3",
+   "tuned": "piper/piper-en_GB-southern_english_female-medium-s1-tuned.mp3",
+   "polished": "piper/piper-en_GB-southern_english_female-medium-s1-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-southern_english_female-medium-s1-plain.mp3",
+    "gen_s": 1.56,
+    "audio_s": 23.35
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-southern_english_female-medium-s1-tuned.mp3",
+    "gen_s": 1.57,
+    "audio_s": 24.4
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-southern_english_female-medium-s1-polished.mp3",
+    "gen_s": 1.96,
+    "audio_s": 23.91
+   }
+  },
+  "gen_s": 5.09,
+  "audio_s": 71.65,
+  "rtf": 0.071,
+  "status": "ok"
+ },
+ "piper-en_GB-southern_english_female-medium-s2": {
+  "id": "piper-en_GB-southern_english_female-medium-s2",
+  "engine": "piper",
+  "voice": "en_GB-southern_english_female-medium",
+  "voice_name": "southern_english_female",
+  "speaker": 2,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 28,
+  "onnx_key": "en/en_GB/southern_english_female/medium/en_GB-southern_english_female-medium.onnx",
+  "cfg_key": "en/en_GB/southern_english_female/medium/en_GB-southern_english_female-medium.onnx.json",
+  "card_key": "en/en_GB/southern_english_female/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/southern_english_female/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-southern_english_female-medium-s2-plain.mp3",
+   "tuned": "piper/piper-en_GB-southern_english_female-medium-s2-tuned.mp3",
+   "polished": "piper/piper-en_GB-southern_english_female-medium-s2-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-southern_english_female-medium-s2-plain.mp3",
+    "gen_s": 1.51,
+    "audio_s": 21.75
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-southern_english_female-medium-s2-tuned.mp3",
+    "gen_s": 1.54,
+    "audio_s": 23.04
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-southern_english_female-medium-s2-polished.mp3",
+    "gen_s": 2.01,
+    "audio_s": 22.98
+   }
+  },
+  "gen_s": 5.06,
+  "audio_s": 67.76,
+  "rtf": 0.075,
+  "status": "ok"
+ },
+ "piper-en_GB-vctk-medium-s0": {
+  "id": "piper-en_GB-vctk-medium-s0",
+  "engine": "piper",
+  "voice": "en_GB-vctk-medium",
+  "voice_name": "vctk",
+  "speaker": 0,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 109,
+  "onnx_key": "en/en_GB/vctk/medium/en_GB-vctk-medium.onnx",
+  "cfg_key": "en/en_GB/vctk/medium/en_GB-vctk-medium.onnx.json",
+  "card_key": "en/en_GB/vctk/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/vctk/medium",
+  "size_mb": 77.0,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-vctk-medium-s0-plain.mp3",
+   "tuned": "piper/piper-en_GB-vctk-medium-s0-tuned.mp3",
+   "polished": "piper/piper-en_GB-vctk-medium-s0-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-vctk-medium-s0-plain.mp3",
+    "gen_s": 1.32,
+    "audio_s": 17.04
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-vctk-medium-s0-tuned.mp3",
+    "gen_s": 1.31,
+    "audio_s": 17.82
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-vctk-medium-s0-polished.mp3",
+    "gen_s": 1.57,
+    "audio_s": 17.71
+   }
+  },
+  "gen_s": 4.21,
+  "audio_s": 52.58,
+  "rtf": 0.08,
+  "status": "ok"
+ },
+ "piper-en_GB-vctk-medium-s1": {
+  "id": "piper-en_GB-vctk-medium-s1",
+  "engine": "piper",
+  "voice": "en_GB-vctk-medium",
+  "voice_name": "vctk",
+  "speaker": 1,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 109,
+  "onnx_key": "en/en_GB/vctk/medium/en_GB-vctk-medium.onnx",
+  "cfg_key": "en/en_GB/vctk/medium/en_GB-vctk-medium.onnx.json",
+  "card_key": "en/en_GB/vctk/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/vctk/medium",
+  "size_mb": 77.0,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-vctk-medium-s1-plain.mp3",
+   "tuned": "piper/piper-en_GB-vctk-medium-s1-tuned.mp3",
+   "polished": "piper/piper-en_GB-vctk-medium-s1-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-vctk-medium-s1-plain.mp3",
+    "gen_s": 1.38,
+    "audio_s": 18.84
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-vctk-medium-s1-tuned.mp3",
+    "gen_s": 1.39,
+    "audio_s": 19.58
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-vctk-medium-s1-polished.mp3",
+    "gen_s": 1.64,
+    "audio_s": 18.87
+   }
+  },
+  "gen_s": 4.41,
+  "audio_s": 57.29,
+  "rtf": 0.077,
+  "status": "ok"
+ },
+ "piper-en_GB-vctk-medium-s2": {
+  "id": "piper-en_GB-vctk-medium-s2",
+  "engine": "piper",
+  "voice": "en_GB-vctk-medium",
+  "voice_name": "vctk",
+  "speaker": 2,
+  "language_code": "en_GB",
+  "language": "English",
+  "lang": "en",
+  "quality": "medium",
+  "num_speakers": 109,
+  "onnx_key": "en/en_GB/vctk/medium/en_GB-vctk-medium.onnx",
+  "cfg_key": "en/en_GB/vctk/medium/en_GB-vctk-medium.onnx.json",
+  "card_key": "en/en_GB/vctk/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/vctk/medium",
+  "size_mb": 77.0,
+  "approx": false,
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-en_GB-vctk-medium-s2-plain.mp3",
+   "tuned": "piper/piper-en_GB-vctk-medium-s2-tuned.mp3",
+   "polished": "piper/piper-en_GB-vctk-medium-s2-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-en_GB-vctk-medium-s2-plain.mp3",
+    "gen_s": 1.44,
+    "audio_s": 20.79
+   },
+   "tuned": {
+    "file": "piper/piper-en_GB-vctk-medium-s2-tuned.mp3",
+    "gen_s": 1.46,
+    "audio_s": 22.34
+   },
+   "polished": {
+    "file": "piper/piper-en_GB-vctk-medium-s2-polished.mp3",
+    "gen_s": 1.82,
+    "audio_s": 22.12
+   }
+  },
+  "gen_s": 4.72,
+  "audio_s": 65.25,
+  "rtf": 0.072,
+  "status": "ok"
+ },
+ "piper-af_ZA-google-medium": {
+  "id": "piper-af_ZA-google-medium",
+  "engine": "piper",
+  "voice": "af_ZA-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "af_ZA",
+  "language": "Afrikaans",
+  "lang": "af",
+  "quality": "medium",
+  "num_speakers": 9,
+  "onnx_key": "af/af_ZA/google/medium/af_ZA-google-medium.onnx",
+  "cfg_key": "af/af_ZA/google/medium/af_ZA-google-medium.onnx.json",
+  "card_key": "af/af_ZA/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/af/af_ZA/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-af_ZA-google-medium-plain.mp3",
+   "polished": "piper/piper-af_ZA-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-af_ZA-google-medium-plain.mp3",
+    "gen_s": 0.8,
+    "audio_s": 5.67
+   },
+   "polished": {
+    "file": "piper/piper-af_ZA-google-medium-polished.mp3",
+    "gen_s": 0.97,
+    "audio_s": 6.08
+   }
+  },
+  "gen_s": 1.77,
+  "audio_s": 11.75,
+  "rtf": 0.151,
+  "status": "ok"
+ },
+ "piper-ar_JO-clartts-medium": {
+  "id": "piper-ar_JO-clartts-medium",
+  "engine": "piper",
+  "voice": "ar_JO-clartts-medium",
+  "voice_name": "clartts",
+  "speaker": null,
+  "language_code": "ar_JO",
+  "language": "Arabic",
+  "lang": "ar",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "ar/ar_JO/clartts/medium/ar_JO-clartts-medium.onnx",
+  "cfg_key": "ar/ar_JO/clartts/medium/ar_JO-clartts-medium.onnx.json",
+  "card_key": "ar/ar_JO/clartts/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/clartts/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ar_JO-clartts-medium-plain.mp3",
+   "polished": "piper/piper-ar_JO-clartts-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ar_JO-clartts-medium-plain.mp3",
+    "gen_s": 0.91,
+    "audio_s": 6.33
+   },
+   "polished": {
+    "file": "piper/piper-ar_JO-clartts-medium-polished.mp3",
+    "gen_s": 1.1,
+    "audio_s": 7.13
+   }
+  },
+  "gen_s": 2.01,
+  "audio_s": 13.46,
+  "rtf": 0.149,
+  "status": "ok"
+ },
+ "piper-bg_BG-dimitar-medium": {
+  "id": "piper-bg_BG-dimitar-medium",
+  "engine": "piper",
+  "voice": "bg_BG-dimitar-medium",
+  "voice_name": "dimitar",
+  "speaker": null,
+  "language_code": "bg_BG",
+  "language": "Bulgarian",
+  "lang": "bg",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "bg/bg_BG/dimitar/medium/bg_BG-dimitar-medium.onnx",
+  "cfg_key": "bg/bg_BG/dimitar/medium/bg_BG-dimitar-medium.onnx.json",
+  "card_key": "bg/bg_BG/dimitar/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/bg/bg_BG/dimitar/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-bg_BG-dimitar-medium-plain.mp3",
+   "polished": "piper/piper-bg_BG-dimitar-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-bg_BG-dimitar-medium-plain.mp3",
+    "gen_s": 0.72,
+    "audio_s": 4.71
+   },
+   "polished": {
+    "file": "piper/piper-bg_BG-dimitar-medium-polished.mp3",
+    "gen_s": 0.85,
+    "audio_s": 5.1
+   }
+  },
+  "gen_s": 1.58,
+  "audio_s": 9.81,
+  "rtf": 0.161,
+  "status": "ok"
+ },
+ "piper-bn_BD-google-medium": {
+  "id": "piper-bn_BD-google-medium",
+  "engine": "piper",
+  "voice": "bn_BD-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "bn_BD",
+  "language": "Bengali",
+  "lang": "bn",
+  "quality": "medium",
+  "num_speakers": 16,
+  "onnx_key": "bn/bn_BD/google/medium/bn_BD-google-medium.onnx",
+  "cfg_key": "bn/bn_BD/google/medium/bn_BD-google-medium.onnx.json",
+  "card_key": "bn/bn_BD/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/bn/bn_BD/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-bn_BD-google-medium-plain.mp3",
+   "polished": "piper/piper-bn_BD-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-bn_BD-google-medium-plain.mp3",
+    "gen_s": 0.82,
+    "audio_s": 5.19
+   },
+   "polished": {
+    "file": "piper/piper-bn_BD-google-medium-polished.mp3",
+    "gen_s": 0.9,
+    "audio_s": 5.5
+   }
+  },
+  "gen_s": 1.72,
+  "audio_s": 10.69,
+  "rtf": 0.161,
+  "status": "ok"
+ },
+ "piper-ca_ES-upc_ona-medium": {
+  "id": "piper-ca_ES-upc_ona-medium",
+  "engine": "piper",
+  "voice": "ca_ES-upc_ona-medium",
+  "voice_name": "upc_ona",
+  "speaker": null,
+  "language_code": "ca_ES",
+  "language": "Catalan",
+  "lang": "ca",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "ca/ca_ES/upc_ona/medium/ca_ES-upc_ona-medium.onnx",
+  "cfg_key": "ca/ca_ES/upc_ona/medium/ca_ES-upc_ona-medium.onnx.json",
+  "card_key": "ca/ca_ES/upc_ona/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ca/ca_ES/upc_ona/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ca_ES-upc_ona-medium-plain.mp3",
+   "polished": "piper/piper-ca_ES-upc_ona-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ca_ES-upc_ona-medium-plain.mp3",
+    "gen_s": 0.75,
+    "audio_s": 4.75
+   },
+   "polished": {
+    "file": "piper/piper-ca_ES-upc_ona-medium-polished.mp3",
+    "gen_s": 0.87,
+    "audio_s": 5.04
+   }
+  },
+  "gen_s": 1.63,
+  "audio_s": 9.79,
+  "rtf": 0.166,
+  "status": "ok"
+ },
+ "piper-cs_CZ-jirka-medium": {
+  "id": "piper-cs_CZ-jirka-medium",
+  "engine": "piper",
+  "voice": "cs_CZ-jirka-medium",
+  "voice_name": "jirka",
+  "speaker": null,
+  "language_code": "cs_CZ",
+  "language": "Czech",
+  "lang": "cs",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "cs/cs_CZ/jirka/medium/cs_CZ-jirka-medium.onnx",
+  "cfg_key": "cs/cs_CZ/jirka/medium/cs_CZ-jirka-medium.onnx.json",
+  "card_key": "cs/cs_CZ/jirka/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/cs/cs_CZ/jirka/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-cs_CZ-jirka-medium-plain.mp3",
+   "polished": "piper/piper-cs_CZ-jirka-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-cs_CZ-jirka-medium-plain.mp3",
+    "gen_s": 0.91,
+    "audio_s": 8.46
+   },
+   "polished": {
+    "file": "piper/piper-cs_CZ-jirka-medium-polished.mp3",
+    "gen_s": 1.08,
+    "audio_s": 9.04
+   }
+  },
+  "gen_s": 2.0,
+  "audio_s": 17.51,
+  "rtf": 0.114,
+  "status": "ok"
+ },
+ "piper-cy_GB-bu_tts-medium": {
+  "id": "piper-cy_GB-bu_tts-medium",
+  "engine": "piper",
+  "voice": "cy_GB-bu_tts-medium",
+  "voice_name": "bu_tts",
+  "speaker": null,
+  "language_code": "cy_GB",
+  "language": "Welsh",
+  "lang": "cy",
+  "quality": "medium",
+  "num_speakers": 7,
+  "onnx_key": "cy/cy_GB/bu_tts/medium/cy_GB-bu_tts-medium.onnx",
+  "cfg_key": "cy/cy_GB/bu_tts/medium/cy_GB-bu_tts-medium.onnx.json",
+  "card_key": "cy/cy_GB/bu_tts/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-cy_GB-bu_tts-medium-plain.mp3",
+   "polished": "piper/piper-cy_GB-bu_tts-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-cy_GB-bu_tts-medium-plain.mp3",
+    "gen_s": 0.81,
+    "audio_s": 5.54
+   },
+   "polished": {
+    "file": "piper/piper-cy_GB-bu_tts-medium-polished.mp3",
+    "gen_s": 0.96,
+    "audio_s": 6.03
+   }
+  },
+  "gen_s": 1.77,
+  "audio_s": 11.56,
+  "rtf": 0.153,
+  "status": "ok"
+ },
+ "piper-da_DK-talesyntese-medium": {
+  "id": "piper-da_DK-talesyntese-medium",
+  "engine": "piper",
+  "voice": "da_DK-talesyntese-medium",
+  "voice_name": "talesyntese",
+  "speaker": null,
+  "language_code": "da_DK",
+  "language": "Danish",
+  "lang": "da",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "da/da_DK/talesyntese/medium/da_DK-talesyntese-medium.onnx",
+  "cfg_key": "da/da_DK/talesyntese/medium/da_DK-talesyntese-medium.onnx.json",
+  "card_key": "da/da_DK/talesyntese/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/da/da_DK/talesyntese/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-da_DK-talesyntese-medium-plain.mp3",
+   "polished": "piper/piper-da_DK-talesyntese-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-da_DK-talesyntese-medium-plain.mp3",
+    "gen_s": 0.77,
+    "audio_s": 4.97
+   },
+   "polished": {
+    "file": "piper/piper-da_DK-talesyntese-medium-polished.mp3",
+    "gen_s": 0.89,
+    "audio_s": 4.96
+   }
+  },
+  "gen_s": 1.66,
+  "audio_s": 9.93,
+  "rtf": 0.167,
+  "status": "ok"
+ },
+ "piper-de_DE-thorsten-high": {
+  "id": "piper-de_DE-thorsten-high",
+  "engine": "piper",
+  "voice": "de_DE-thorsten-high",
+  "voice_name": "thorsten",
+  "speaker": null,
+  "language_code": "de_DE",
+  "language": "German",
+  "lang": "de",
+  "quality": "high",
+  "num_speakers": 1,
+  "onnx_key": "de/de_DE/thorsten/high/de_DE-thorsten-high.onnx",
+  "cfg_key": "de/de_DE/thorsten/high/de_DE-thorsten-high.onnx.json",
+  "card_key": "de/de_DE/thorsten/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/high",
+  "size_mb": 113.9,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-de_DE-thorsten-high-plain.mp3",
+   "polished": "piper/piper-de_DE-thorsten-high-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-de_DE-thorsten-high-plain.mp3",
+    "gen_s": 2.09,
+    "audio_s": 5.0
+   },
+   "polished": {
+    "file": "piper/piper-de_DE-thorsten-high-polished.mp3",
+    "gen_s": 2.21,
+    "audio_s": 5.09
+   }
+  },
+  "gen_s": 4.3,
+  "audio_s": 10.09,
+  "rtf": 0.426,
+  "status": "ok"
+ },
+ "piper-el_GR-joy-medium": {
+  "id": "piper-el_GR-joy-medium",
+  "engine": "piper",
+  "voice": "el_GR-joy-medium",
+  "voice_name": "joy",
+  "speaker": null,
+  "language_code": "el_GR",
+  "language": "Greek",
+  "lang": "el",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "el/el_GR/joy/medium/el_GR-joy-medium.onnx",
+  "cfg_key": "el/el_GR/joy/medium/el_GR-joy-medium.onnx.json",
+  "card_key": "el/el_GR/joy/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/el/el_GR/joy/medium",
+  "size_mb": 63.5,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-el_GR-joy-medium-plain.mp3",
+   "polished": "piper/piper-el_GR-joy-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-el_GR-joy-medium-plain.mp3",
+    "gen_s": 1.03,
+    "audio_s": 6.63
+   },
+   "polished": {
+    "file": "piper/piper-el_GR-joy-medium-polished.mp3",
+    "gen_s": 1.2,
+    "audio_s": 8.25
+   }
+  },
+  "gen_s": 2.23,
+  "audio_s": 14.88,
+  "rtf": 0.15,
+  "status": "ok"
+ },
+ "piper-es_AR-daniela-high": {
+  "id": "piper-es_AR-daniela-high",
+  "engine": "piper",
+  "voice": "es_AR-daniela-high",
+  "voice_name": "daniela",
+  "speaker": null,
+  "language_code": "es_AR",
+  "language": "Spanish",
+  "lang": "es",
+  "quality": "high",
+  "num_speakers": 1,
+  "onnx_key": "es/es_AR/daniela/high/es_AR-daniela-high.onnx",
+  "cfg_key": "es/es_AR/daniela/high/es_AR-daniela-high.onnx.json",
+  "card_key": "es/es_AR/daniela/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_AR/daniela/high",
+  "size_mb": 114.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-es_AR-daniela-high-plain.mp3",
+   "polished": "piper/piper-es_AR-daniela-high-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-es_AR-daniela-high-plain.mp3",
+    "gen_s": 1.9,
+    "audio_s": 3.72
+   },
+   "polished": {
+    "file": "piper/piper-es_AR-daniela-high-polished.mp3",
+    "gen_s": 1.95,
+    "audio_s": 3.8
+   }
+  },
+  "gen_s": 3.85,
+  "audio_s": 7.51,
+  "rtf": 0.513,
+  "status": "ok"
+ },
+ "piper-et_EE-news-medium": {
+  "id": "piper-et_EE-news-medium",
+  "engine": "piper",
+  "voice": "et_EE-news-medium",
+  "voice_name": "news",
+  "speaker": null,
+  "language_code": "et_EE",
+  "language": "Estonian",
+  "lang": "et",
+  "quality": "medium",
+  "num_speakers": 4,
+  "onnx_key": "et/et_EE/news/medium/et_EE-news-medium.onnx",
+  "cfg_key": "et/et_EE/news/medium/et_EE-news-medium.onnx.json",
+  "card_key": "et/et_EE/news/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/et/et_EE/news/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-et_EE-news-medium-plain.mp3",
+   "polished": "piper/piper-et_EE-news-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-et_EE-news-medium-plain.mp3",
+    "gen_s": 0.77,
+    "audio_s": 4.47
+   },
+   "polished": {
+    "file": "piper/piper-et_EE-news-medium-polished.mp3",
+    "gen_s": 0.87,
+    "audio_s": 4.84
+   }
+  },
+  "gen_s": 1.65,
+  "audio_s": 9.31,
+  "rtf": 0.177,
+  "status": "ok"
+ },
+ "piper-eu_ES-antton-medium": {
+  "id": "piper-eu_ES-antton-medium",
+  "engine": "piper",
+  "voice": "eu_ES-antton-medium",
+  "voice_name": "antton",
+  "speaker": null,
+  "language_code": "eu_ES",
+  "language": "Basque",
+  "lang": "eu",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "eu/eu_ES/antton/medium/eu_ES-antton-medium.onnx",
+  "cfg_key": "eu/eu_ES/antton/medium/eu_ES-antton-medium.onnx.json",
+  "card_key": "eu/eu_ES/antton/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/eu/eu_ES/antton/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-eu_ES-antton-medium-plain.mp3",
+   "polished": "piper/piper-eu_ES-antton-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-eu_ES-antton-medium-plain.mp3",
+    "gen_s": 0.77,
+    "audio_s": 5.29
+   },
+   "polished": {
+    "file": "piper/piper-eu_ES-antton-medium-polished.mp3",
+    "gen_s": 0.91,
+    "audio_s": 5.62
+   }
+  },
+  "gen_s": 1.69,
+  "audio_s": 10.91,
+  "rtf": 0.155,
+  "status": "ok"
+ },
+ "piper-fa_IR-amir-medium": {
+  "id": "piper-fa_IR-amir-medium",
+  "engine": "piper",
+  "voice": "fa_IR-amir-medium",
+  "voice_name": "amir",
+  "speaker": null,
+  "language_code": "fa_IR",
+  "language": "Farsi",
+  "lang": "fa",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "fa/fa_IR/amir/medium/fa_IR-amir-medium.onnx",
+  "cfg_key": "fa/fa_IR/amir/medium/fa_IR-amir-medium.onnx.json",
+  "card_key": "fa/fa_IR/amir/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/amir/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-fa_IR-amir-medium-plain.mp3",
+   "polished": "piper/piper-fa_IR-amir-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-fa_IR-amir-medium-plain.mp3",
+    "gen_s": 0.75,
+    "audio_s": 4.45
+   },
+   "polished": {
+    "file": "piper/piper-fa_IR-amir-medium-polished.mp3",
+    "gen_s": 0.88,
+    "audio_s": 4.91
+   }
+  },
+  "gen_s": 1.63,
+  "audio_s": 9.36,
+  "rtf": 0.174,
+  "status": "ok"
+ },
+ "piper-fi_FI-harri-medium": {
+  "id": "piper-fi_FI-harri-medium",
+  "engine": "piper",
+  "voice": "fi_FI-harri-medium",
+  "voice_name": "harri",
+  "speaker": null,
+  "language_code": "fi_FI",
+  "language": "Finnish",
+  "lang": "fi",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "fi/fi_FI/harri/medium/fi_FI-harri-medium.onnx",
+  "cfg_key": "fi/fi_FI/harri/medium/fi_FI-harri-medium.onnx.json",
+  "card_key": "fi/fi_FI/harri/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/fi/fi_FI/harri/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-fi_FI-harri-medium-plain.mp3",
+   "polished": "piper/piper-fi_FI-harri-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-fi_FI-harri-medium-plain.mp3",
+    "gen_s": 0.88,
+    "audio_s": 6.78
+   },
+   "polished": {
+    "file": "piper/piper-fi_FI-harri-medium-polished.mp3",
+    "gen_s": 1.02,
+    "audio_s": 7.22
+   }
+  },
+  "gen_s": 1.9,
+  "audio_s": 14.0,
+  "rtf": 0.136,
+  "status": "ok"
+ },
+ "piper-fr_FR-gilles-medium": {
+  "id": "piper-fr_FR-gilles-medium",
+  "engine": "piper",
+  "voice": "fr_FR-gilles-medium",
+  "voice_name": "gilles",
+  "speaker": null,
+  "language_code": "fr_FR",
+  "language": "French",
+  "lang": "fr",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "fr/fr_FR/gilles/medium/fr_FR-gilles-medium.onnx",
+  "cfg_key": "fr/fr_FR/gilles/medium/fr_FR-gilles-medium.onnx.json",
+  "card_key": "fr/fr_FR/gilles/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/gilles/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-fr_FR-gilles-medium-plain.mp3",
+   "polished": "piper/piper-fr_FR-gilles-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-fr_FR-gilles-medium-plain.mp3",
+    "gen_s": 0.83,
+    "audio_s": 5.31
+   },
+   "polished": {
+    "file": "piper/piper-fr_FR-gilles-medium-polished.mp3",
+    "gen_s": 0.9,
+    "audio_s": 5.63
+   }
+  },
+  "gen_s": 1.74,
+  "audio_s": 10.94,
+  "rtf": 0.159,
+  "status": "ok"
+ },
+ "piper-gu_IN-google-medium": {
+  "id": "piper-gu_IN-google-medium",
+  "engine": "piper",
+  "voice": "gu_IN-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "gu_IN",
+  "language": "Gujarati",
+  "lang": "gu",
+  "quality": "medium",
+  "num_speakers": 35,
+  "onnx_key": "gu/gu_IN/google/medium/gu_IN-google-medium.onnx",
+  "cfg_key": "gu/gu_IN/google/medium/gu_IN-google-medium.onnx.json",
+  "card_key": "gu/gu_IN/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/gu/gu_IN/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-gu_IN-google-medium-plain.mp3",
+   "polished": "piper/piper-gu_IN-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-gu_IN-google-medium-plain.mp3",
+    "gen_s": 0.83,
+    "audio_s": 5.92
+   },
+   "polished": {
+    "file": "piper/piper-gu_IN-google-medium-polished.mp3",
+    "gen_s": 0.97,
+    "audio_s": 6.37
+   }
+  },
+  "gen_s": 1.8,
+  "audio_s": 12.29,
+  "rtf": 0.146,
+  "status": "ok"
+ },
+ "piper-he_IL-saspeech-medium": {
+  "id": "piper-he_IL-saspeech-medium",
+  "engine": "piper",
+  "voice": "he_IL-saspeech-medium",
+  "voice_name": "saspeech",
+  "speaker": null,
+  "language_code": "he_IL",
+  "language": "Hebrew",
+  "lang": "he",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "he/he_IL/saspeech/medium/he_IL-saspeech-medium.onnx",
+  "cfg_key": "he/he_IL/saspeech/medium/he_IL-saspeech-medium.onnx.json",
+  "card_key": "he/he_IL/saspeech/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/he/he_IL/saspeech/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-he_IL-saspeech-medium-plain.mp3",
+   "polished": "piper/piper-he_IL-saspeech-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-he_IL-saspeech-medium-plain.mp3",
+    "gen_s": 0.78,
+    "audio_s": 2.65
+   },
+   "polished": {
+    "file": "piper/piper-he_IL-saspeech-medium-polished.mp3",
+    "gen_s": 0.85,
+    "audio_s": 2.88
+   }
+  },
+  "gen_s": 1.64,
+  "audio_s": 5.53,
+  "rtf": 0.296,
+  "status": "ok"
+ },
+ "piper-hi_IN-pratham-medium": {
+  "id": "piper-hi_IN-pratham-medium",
+  "engine": "piper",
+  "voice": "hi_IN-pratham-medium",
+  "voice_name": "pratham",
+  "speaker": null,
+  "language_code": "hi_IN",
+  "language": "Hindi",
+  "lang": "hi",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "hi/hi_IN/pratham/medium/hi_IN-pratham-medium.onnx",
+  "cfg_key": "hi/hi_IN/pratham/medium/hi_IN-pratham-medium.onnx.json",
+  "card_key": "hi/hi_IN/pratham/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/pratham/medium",
+  "size_mb": 63.5,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-hi_IN-pratham-medium-plain.mp3",
+   "polished": "piper/piper-hi_IN-pratham-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-hi_IN-pratham-medium-plain.mp3",
+    "gen_s": 1.08,
+    "audio_s": 5.62
+   },
+   "polished": {
+    "file": "piper/piper-hi_IN-pratham-medium-polished.mp3",
+    "gen_s": 1.13,
+    "audio_s": 5.89
+   }
+  },
+  "gen_s": 2.21,
+  "audio_s": 11.51,
+  "rtf": 0.192,
+  "status": "ok"
+ },
+ "piper-hu_HU-anna-medium": {
+  "id": "piper-hu_HU-anna-medium",
+  "engine": "piper",
+  "voice": "hu_HU-anna-medium",
+  "voice_name": "anna",
+  "speaker": null,
+  "language_code": "hu_HU",
+  "language": "Hungarian",
+  "lang": "hu",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "hu/hu_HU/anna/medium/hu_HU-anna-medium.onnx",
+  "cfg_key": "hu/hu_HU/anna/medium/hu_HU-anna-medium.onnx.json",
+  "card_key": "hu/hu_HU/anna/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/hu/hu_HU/anna/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-hu_HU-anna-medium-plain.mp3",
+   "polished": "piper/piper-hu_HU-anna-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-hu_HU-anna-medium-plain.mp3",
+    "gen_s": 0.77,
+    "audio_s": 5.2
+   },
+   "polished": {
+    "file": "piper/piper-hu_HU-anna-medium-polished.mp3",
+    "gen_s": 0.86,
+    "audio_s": 5.53
+   }
+  },
+  "gen_s": 1.64,
+  "audio_s": 10.73,
+  "rtf": 0.153,
+  "status": "ok"
+ },
+ "piper-hy_AM-gor-medium": {
+  "id": "piper-hy_AM-gor-medium",
+  "engine": "piper",
+  "voice": "hy_AM-gor-medium",
+  "voice_name": "gor",
+  "speaker": null,
+  "language_code": "hy_AM",
+  "language": "Armenian",
+  "lang": "hy",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "hy/hy_AM/gor/medium/hy_AM-gor-medium.onnx",
+  "cfg_key": "hy/hy_AM/gor/medium/hy_AM-gor-medium.onnx.json",
+  "card_key": "hy/hy_AM/gor/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/hy/hy_AM/gor/medium",
+  "size_mb": 63.5,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-hy_AM-gor-medium-plain.mp3",
+   "polished": "piper/piper-hy_AM-gor-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-hy_AM-gor-medium-plain.mp3",
+    "gen_s": 0.94,
+    "audio_s": 5.8
+   },
+   "polished": {
+    "file": "piper/piper-hy_AM-gor-medium-polished.mp3",
+    "gen_s": 1.11,
+    "audio_s": 6.13
+   }
+  },
+  "gen_s": 2.05,
+  "audio_s": 11.94,
+  "rtf": 0.172,
+  "status": "ok"
+ },
+ "piper-id_ID-news_tts-medium": {
+  "id": "piper-id_ID-news_tts-medium",
+  "engine": "piper",
+  "voice": "id_ID-news_tts-medium",
+  "voice_name": "news_tts",
+  "speaker": null,
+  "language_code": "id_ID",
+  "language": "Indonesian",
+  "lang": "id",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "id/id_ID/news_tts/medium/id_ID-news_tts-medium.onnx",
+  "cfg_key": "id/id_ID/news_tts/medium/id_ID-news_tts-medium.onnx.json",
+  "card_key": "id/id_ID/news_tts/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/id/id_ID/news_tts/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-id_ID-news_tts-medium-plain.mp3",
+   "polished": "piper/piper-id_ID-news_tts-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-id_ID-news_tts-medium-plain.mp3",
+    "gen_s": 0.79,
+    "audio_s": 6.29
+   },
+   "polished": {
+    "file": "piper/piper-id_ID-news_tts-medium-polished.mp3",
+    "gen_s": 0.98,
+    "audio_s": 6.84
+   }
+  },
+  "gen_s": 1.77,
+  "audio_s": 13.13,
+  "rtf": 0.135,
+  "status": "ok"
+ },
+ "piper-is_IS-bui-medium": {
+  "id": "piper-is_IS-bui-medium",
+  "engine": "piper",
+  "voice": "is_IS-bui-medium",
+  "voice_name": "bui",
+  "speaker": null,
+  "language_code": "is_IS",
+  "language": "Icelandic",
+  "lang": "is",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "is/is_IS/bui/medium/is_IS-bui-medium.onnx",
+  "cfg_key": "is/is_IS/bui/medium/is_IS-bui-medium.onnx.json",
+  "card_key": "is/is_IS/bui/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/is/is_IS/bui/medium",
+  "size_mb": 76.5,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-is_IS-bui-medium-plain.mp3",
+   "polished": "piper/piper-is_IS-bui-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-is_IS-bui-medium-plain.mp3",
+    "gen_s": 0.99,
+    "audio_s": 5.93
+   },
+   "polished": {
+    "file": "piper/piper-is_IS-bui-medium-polished.mp3",
+    "gen_s": 1.15,
+    "audio_s": 6.13
+   }
+  },
+  "gen_s": 2.15,
+  "audio_s": 12.06,
+  "rtf": 0.178,
+  "status": "ok"
+ },
+ "piper-it_IT-serena-high": {
+  "id": "piper-it_IT-serena-high",
+  "engine": "piper",
+  "voice": "it_IT-serena-high",
+  "voice_name": "serena",
+  "speaker": null,
+  "language_code": "it_IT",
+  "language": "Italian",
+  "lang": "it",
+  "quality": "high",
+  "num_speakers": 1,
+  "onnx_key": "it/it_IT/serena/high/it_IT-serena-high.onnx",
+  "cfg_key": "it/it_IT/serena/high/it_IT-serena-high.onnx.json",
+  "card_key": "it/it_IT/serena/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/it/it_IT/serena/high",
+  "size_mb": 114.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-it_IT-serena-high-plain.mp3",
+   "polished": "piper/piper-it_IT-serena-high-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-it_IT-serena-high-plain.mp3",
+    "gen_s": 2.12,
+    "audio_s": 4.57
+   },
+   "polished": {
+    "file": "piper/piper-it_IT-serena-high-polished.mp3",
+    "gen_s": 2.36,
+    "audio_s": 4.89
+   }
+  },
+  "gen_s": 4.48,
+  "audio_s": 9.46,
+  "rtf": 0.473,
+  "status": "ok"
+ },
+ "piper-ja_JP-hi_fi_captain-medium": {
+  "id": "piper-ja_JP-hi_fi_captain-medium",
+  "engine": "piper",
+  "voice": "ja_JP-hi_fi_captain-medium",
+  "voice_name": "hi_fi_captain",
+  "speaker": null,
+  "language_code": "ja_JP",
+  "language": "Japanese",
+  "lang": "ja",
+  "quality": "medium",
+  "num_speakers": 2,
+  "onnx_key": "ja/ja_JP/hi_fi_captain/medium/ja_JP-hi_fi_captain-medium.onnx",
+  "cfg_key": "ja/ja_JP/hi_fi_captain/medium/ja_JP-hi_fi_captain-medium.onnx.json",
+  "card_key": "ja/ja_JP/hi_fi_captain/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ja/ja_JP/hi_fi_captain/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {},
+  "done_variants": {},
+  "gen_s": 0.0,
+  "audio_s": 0.0,
+  "rtf": null,
+  "status": "failed",
+  "error": "piper: on3.12/site-packages/piper_tts/__main__.py\", line 205, in <genexpr>\n    for audio_chunk in voice.synthesize(line, syn_config)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/piper_tts/voice.py\", line 469, in synthesize\n    sentence_phonemes = self.phonemize(text)\n                        ^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/piper_tts/voice.py\", line 331, in phonemize\n    phonemizer = JapanesePhonemizer()\n                 ^^^^^^^^^^^^^^^^^^^^\n"
+ },
+ "piper-ka_GE-natia-medium": {
+  "id": "piper-ka_GE-natia-medium",
+  "engine": "piper",
+  "voice": "ka_GE-natia-medium",
+  "voice_name": "natia",
+  "speaker": null,
+  "language_code": "ka_GE",
+  "language": "Georgian",
+  "lang": "ka",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx",
+  "cfg_key": "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx.json",
+  "card_key": "ka/ka_GE/natia/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ka/ka_GE/natia/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ka_GE-natia-medium-plain.mp3",
+   "polished": "piper/piper-ka_GE-natia-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ka_GE-natia-medium-plain.mp3",
+    "gen_s": 0.88,
+    "audio_s": 6.85
+   },
+   "polished": {
+    "file": "piper/piper-ka_GE-natia-medium-polished.mp3",
+    "gen_s": 1.01,
+    "audio_s": 7.31
+   }
+  },
+  "gen_s": 1.89,
+  "audio_s": 14.16,
+  "rtf": 0.133,
+  "status": "ok"
+ },
+ "piper-kk_KZ-issai-high": {
+  "id": "piper-kk_KZ-issai-high",
+  "engine": "piper",
+  "voice": "kk_KZ-issai-high",
+  "voice_name": "issai",
+  "speaker": null,
+  "language_code": "kk_KZ",
+  "language": "Kazakh",
+  "lang": "kk",
+  "quality": "high",
+  "num_speakers": 6,
+  "onnx_key": "kk/kk_KZ/issai/high/kk_KZ-issai-high.onnx",
+  "cfg_key": "kk/kk_KZ/issai/high/kk_KZ-issai-high.onnx.json",
+  "card_key": "kk/kk_KZ/issai/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/kk/kk_KZ/issai/high",
+  "size_mb": 127.9,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-kk_KZ-issai-high-plain.mp3",
+   "polished": "piper/piper-kk_KZ-issai-high-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-kk_KZ-issai-high-plain.mp3",
+    "gen_s": 2.39,
+    "audio_s": 5.89
+   },
+   "polished": {
+    "file": "piper/piper-kk_KZ-issai-high-polished.mp3",
+    "gen_s": 2.74,
+    "audio_s": 6.49
+   }
+  },
+  "gen_s": 5.13,
+  "audio_s": 12.38,
+  "rtf": 0.414,
+  "status": "ok"
+ },
+ "piper-kn_IN-google-medium": {
+  "id": "piper-kn_IN-google-medium",
+  "engine": "piper",
+  "voice": "kn_IN-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "kn_IN",
+  "language": "Kannada",
+  "lang": "kn",
+  "quality": "medium",
+  "num_speakers": 45,
+  "onnx_key": "kn/kn_IN/google/medium/kn_IN-google-medium.onnx",
+  "cfg_key": "kn/kn_IN/google/medium/kn_IN-google-medium.onnx.json",
+  "card_key": "kn/kn_IN/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/kn/kn_IN/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-kn_IN-google-medium-plain.mp3",
+   "polished": "piper/piper-kn_IN-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-kn_IN-google-medium-plain.mp3",
+    "gen_s": 0.87,
+    "audio_s": 6.55
+   },
+   "polished": {
+    "file": "piper/piper-kn_IN-google-medium-polished.mp3",
+    "gen_s": 1.02,
+    "audio_s": 7.06
+   }
+  },
+  "gen_s": 1.89,
+  "audio_s": 13.61,
+  "rtf": 0.139,
+  "status": "ok"
+ },
+ "piper-ko_KR-kss-medium": {
+  "id": "piper-ko_KR-kss-medium",
+  "engine": "piper",
+  "voice": "ko_KR-kss-medium",
+  "voice_name": "kss",
+  "speaker": null,
+  "language_code": "ko_KR",
+  "language": "Korean",
+  "lang": "ko",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "ko/ko_KR/kss/medium/ko_KR-kss-medium.onnx",
+  "cfg_key": "ko/ko_KR/kss/medium/ko_KR-kss-medium.onnx.json",
+  "card_key": "ko/ko_KR/kss/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ko/ko_KR/kss/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ko_KR-kss-medium-plain.mp3",
+   "polished": "piper/piper-ko_KR-kss-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ko_KR-kss-medium-plain.mp3",
+    "gen_s": 0.75,
+    "audio_s": 4.85
+   },
+   "polished": {
+    "file": "piper/piper-ko_KR-kss-medium-polished.mp3",
+    "gen_s": 0.86,
+    "audio_s": 5.34
+   }
+  },
+  "gen_s": 1.61,
+  "audio_s": 10.19,
+  "rtf": 0.158,
+  "status": "ok"
+ },
+ "piper-ku_TR-berfin_renas-medium": {
+  "id": "piper-ku_TR-berfin_renas-medium",
+  "engine": "piper",
+  "voice": "ku_TR-berfin_renas-medium",
+  "voice_name": "berfin_renas",
+  "speaker": null,
+  "language_code": "ku_TR",
+  "language": "Kurmanji Kurdish",
+  "lang": "ku",
+  "quality": "medium",
+  "num_speakers": 2,
+  "onnx_key": "ku/ku_TR/berfin_renas/medium/ku_TR-berfin_renas-medium.onnx",
+  "cfg_key": "ku/ku_TR/berfin_renas/medium/ku_TR-berfin_renas-medium.onnx.json",
+  "card_key": "ku/ku_TR/berfin_renas/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ku/ku_TR/berfin_renas/medium",
+  "size_mb": 77.1,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ku_TR-berfin_renas-medium-plain.mp3",
+   "polished": "piper/piper-ku_TR-berfin_renas-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ku_TR-berfin_renas-medium-plain.mp3",
+    "gen_s": 1.0,
+    "audio_s": 5.75
+   },
+   "polished": {
+    "file": "piper/piper-ku_TR-berfin_renas-medium-polished.mp3",
+    "gen_s": 1.1,
+    "audio_s": 5.94
+   }
+  },
+  "gen_s": 2.09,
+  "audio_s": 11.69,
+  "rtf": 0.179,
+  "status": "ok"
+ },
+ "piper-lb_LU-marylux-medium": {
+  "id": "piper-lb_LU-marylux-medium",
+  "engine": "piper",
+  "voice": "lb_LU-marylux-medium",
+  "voice_name": "marylux",
+  "speaker": null,
+  "language_code": "lb_LU",
+  "language": "Luxembourgish",
+  "lang": "lb",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "lb/lb_LU/marylux/medium/lb_LU-marylux-medium.onnx",
+  "cfg_key": "lb/lb_LU/marylux/medium/lb_LU-marylux-medium.onnx.json",
+  "card_key": "lb/lb_LU/marylux/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/lb/lb_LU/marylux/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-lb_LU-marylux-medium-plain.mp3",
+   "polished": "piper/piper-lb_LU-marylux-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-lb_LU-marylux-medium-plain.mp3",
+    "gen_s": 0.74,
+    "audio_s": 4.01
+   },
+   "polished": {
+    "file": "piper/piper-lb_LU-marylux-medium-polished.mp3",
+    "gen_s": 0.83,
+    "audio_s": 4.32
+   }
+  },
+  "gen_s": 1.57,
+  "audio_s": 8.32,
+  "rtf": 0.188,
+  "status": "ok"
+ },
+ "piper-lt_LT-ingute-medium": {
+  "id": "piper-lt_LT-ingute-medium",
+  "engine": "piper",
+  "voice": "lt_LT-ingute-medium",
+  "voice_name": "ingute",
+  "speaker": null,
+  "language_code": "lt_LT",
+  "language": "Lithuanian",
+  "lang": "lt",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "lt/lt_LT/ingute/medium/lt_LT-ingute-medium.onnx",
+  "cfg_key": "lt/lt_LT/ingute/medium/lt_LT-ingute-medium.onnx.json",
+  "card_key": "lt/lt_LT/ingute/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/lt/lt_LT/ingute/medium",
+  "size_mb": 63.5,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-lt_LT-ingute-medium-plain.mp3",
+   "polished": "piper/piper-lt_LT-ingute-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-lt_LT-ingute-medium-plain.mp3",
+    "gen_s": 1.26,
+    "audio_s": 8.15
+   },
+   "polished": {
+    "file": "piper/piper-lt_LT-ingute-medium-polished.mp3",
+    "gen_s": 1.4,
+    "audio_s": 7.4
+   }
+  },
+  "gen_s": 2.66,
+  "audio_s": 15.55,
+  "rtf": 0.171,
+  "status": "ok"
+ },
+ "piper-lv_LV-aivars-medium": {
+  "id": "piper-lv_LV-aivars-medium",
+  "engine": "piper",
+  "voice": "lv_LV-aivars-medium",
+  "voice_name": "aivars",
+  "speaker": null,
+  "language_code": "lv_LV",
+  "language": "Latvian",
+  "lang": "lv",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "lv/lv_LV/aivars/medium/lv_LV-aivars-medium.onnx",
+  "cfg_key": "lv/lv_LV/aivars/medium/lv_LV-aivars-medium.onnx.json",
+  "card_key": "lv/lv_LV/aivars/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/lv/lv_LV/aivars/medium",
+  "size_mb": 63.5,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-lv_LV-aivars-medium-plain.mp3",
+   "polished": "piper/piper-lv_LV-aivars-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-lv_LV-aivars-medium-plain.mp3",
+    "gen_s": 1.06,
+    "audio_s": 7.55
+   },
+   "polished": {
+    "file": "piper/piper-lv_LV-aivars-medium-polished.mp3",
+    "gen_s": 1.25,
+    "audio_s": 7.74
+   }
+  },
+  "gen_s": 2.31,
+  "audio_s": 15.29,
+  "rtf": 0.151,
+  "status": "ok"
+ },
+ "piper-ml_IN-arjun-medium": {
+  "id": "piper-ml_IN-arjun-medium",
+  "engine": "piper",
+  "voice": "ml_IN-arjun-medium",
+  "voice_name": "arjun",
+  "speaker": null,
+  "language_code": "ml_IN",
+  "language": "Malayalam",
+  "lang": "ml",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "ml/ml_IN/arjun/medium/ml_IN-arjun-medium.onnx",
+  "cfg_key": "ml/ml_IN/arjun/medium/ml_IN-arjun-medium.onnx.json",
+  "card_key": "ml/ml_IN/arjun/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ml/ml_IN/arjun/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ml_IN-arjun-medium-plain.mp3",
+   "polished": "piper/piper-ml_IN-arjun-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ml_IN-arjun-medium-plain.mp3",
+    "gen_s": 0.93,
+    "audio_s": 9.17
+   },
+   "polished": {
+    "file": "piper/piper-ml_IN-arjun-medium-polished.mp3",
+    "gen_s": 1.13,
+    "audio_s": 9.75
+   }
+  },
+  "gen_s": 2.06,
+  "audio_s": 18.92,
+  "rtf": 0.109,
+  "status": "ok"
+ },
+ "piper-mr_IN-google-medium": {
+  "id": "piper-mr_IN-google-medium",
+  "engine": "piper",
+  "voice": "mr_IN-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "mr_IN",
+  "language": "Marathi",
+  "lang": "mr",
+  "quality": "medium",
+  "num_speakers": 9,
+  "onnx_key": "mr/mr_IN/google/medium/mr_IN-google-medium.onnx",
+  "cfg_key": "mr/mr_IN/google/medium/mr_IN-google-medium.onnx.json",
+  "card_key": "mr/mr_IN/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/mr/mr_IN/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-mr_IN-google-medium-plain.mp3",
+   "polished": "piper/piper-mr_IN-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-mr_IN-google-medium-plain.mp3",
+    "gen_s": 0.82,
+    "audio_s": 5.92
+   },
+   "polished": {
+    "file": "piper/piper-mr_IN-google-medium-polished.mp3",
+    "gen_s": 0.97,
+    "audio_s": 6.36
+   }
+  },
+  "gen_s": 1.79,
+  "audio_s": 12.28,
+  "rtf": 0.145,
+  "status": "ok"
+ },
+ "piper-ne_NP-chitwan-medium": {
+  "id": "piper-ne_NP-chitwan-medium",
+  "engine": "piper",
+  "voice": "ne_NP-chitwan-medium",
+  "voice_name": "chitwan",
+  "speaker": null,
+  "language_code": "ne_NP",
+  "language": "Nepali",
+  "lang": "ne",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "ne/ne_NP/chitwan/medium/ne_NP-chitwan-medium.onnx",
+  "cfg_key": "ne/ne_NP/chitwan/medium/ne_NP-chitwan-medium.onnx.json",
+  "card_key": "ne/ne_NP/chitwan/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ne/ne_NP/chitwan/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ne_NP-chitwan-medium-plain.mp3",
+   "polished": "piper/piper-ne_NP-chitwan-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ne_NP-chitwan-medium-plain.mp3",
+    "gen_s": 0.75,
+    "audio_s": 4.44
+   },
+   "polished": {
+    "file": "piper/piper-ne_NP-chitwan-medium-polished.mp3",
+    "gen_s": 0.83,
+    "audio_s": 4.78
+   }
+  },
+  "gen_s": 1.58,
+  "audio_s": 9.22,
+  "rtf": 0.171,
+  "status": "ok"
+ },
+ "piper-nl_BE-flemishguy-medium": {
+  "id": "piper-nl_BE-flemishguy-medium",
+  "engine": "piper",
+  "voice": "nl_BE-flemishguy-medium",
+  "voice_name": "flemishguy",
+  "speaker": null,
+  "language_code": "nl_BE",
+  "language": "Dutch",
+  "lang": "nl",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "nl/nl_BE/flemishguy/medium/nl_BE-flemishguy-medium.onnx",
+  "cfg_key": "nl/nl_BE/flemishguy/medium/nl_BE-flemishguy-medium.onnx.json",
+  "card_key": "nl/nl_BE/flemishguy/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/nl/nl_BE/flemishguy/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-nl_BE-flemishguy-medium-plain.mp3",
+   "polished": "piper/piper-nl_BE-flemishguy-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-nl_BE-flemishguy-medium-plain.mp3",
+    "gen_s": 0.88,
+    "audio_s": 7.91
+   },
+   "polished": {
+    "file": "piper/piper-nl_BE-flemishguy-medium-polished.mp3",
+    "gen_s": 1.07,
+    "audio_s": 8.44
+   }
+  },
+  "gen_s": 1.96,
+  "audio_s": 16.35,
+  "rtf": 0.12,
+  "status": "ok"
+ },
+ "piper-no_NO-nvcc-medium": {
+  "id": "piper-no_NO-nvcc-medium",
+  "engine": "piper",
+  "voice": "no_NO-nvcc-medium",
+  "voice_name": "nvcc",
+  "speaker": null,
+  "language_code": "no_NO",
+  "language": "Norwegian",
+  "lang": "no",
+  "quality": "medium",
+  "num_speakers": 10,
+  "onnx_key": "no/no_NO/nvcc/medium/no_NO-nvcc-medium.onnx",
+  "cfg_key": "no/no_NO/nvcc/medium/no_NO-nvcc-medium.onnx.json",
+  "card_key": "no/no_NO/nvcc/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/no/no_NO/nvcc/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-no_NO-nvcc-medium-plain.mp3",
+   "polished": "piper/piper-no_NO-nvcc-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-no_NO-nvcc-medium-plain.mp3",
+    "gen_s": 0.74,
+    "audio_s": 4.4
+   },
+   "polished": {
+    "file": "piper/piper-no_NO-nvcc-medium-polished.mp3",
+    "gen_s": 0.9,
+    "audio_s": 4.38
+   }
+  },
+  "gen_s": 1.64,
+  "audio_s": 8.78,
+  "rtf": 0.187,
+  "status": "ok"
+ },
+ "piper-pl_PL-darkman-medium": {
+  "id": "piper-pl_PL-darkman-medium",
+  "engine": "piper",
+  "voice": "pl_PL-darkman-medium",
+  "voice_name": "darkman",
+  "speaker": null,
+  "language_code": "pl_PL",
+  "language": "Polish",
+  "lang": "pl",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "pl/pl_PL/darkman/medium/pl_PL-darkman-medium.onnx",
+  "cfg_key": "pl/pl_PL/darkman/medium/pl_PL-darkman-medium.onnx.json",
+  "card_key": "pl/pl_PL/darkman/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/pl/pl_PL/darkman/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-pl_PL-darkman-medium-plain.mp3",
+   "polished": "piper/piper-pl_PL-darkman-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-pl_PL-darkman-medium-plain.mp3",
+    "gen_s": 0.76,
+    "audio_s": 5.62
+   },
+   "polished": {
+    "file": "piper/piper-pl_PL-darkman-medium-polished.mp3",
+    "gen_s": 0.91,
+    "audio_s": 6.14
+   }
+  },
+  "gen_s": 1.67,
+  "audio_s": 11.76,
+  "rtf": 0.142,
+  "status": "ok"
+ },
+ "piper-pt_BR-cadu-medium": {
+  "id": "piper-pt_BR-cadu-medium",
+  "engine": "piper",
+  "voice": "pt_BR-cadu-medium",
+  "voice_name": "cadu",
+  "speaker": null,
+  "language_code": "pt_BR",
+  "language": "Portuguese",
+  "lang": "pt",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "pt/pt_BR/cadu/medium/pt_BR-cadu-medium.onnx",
+  "cfg_key": "pt/pt_BR/cadu/medium/pt_BR-cadu-medium.onnx.json",
+  "card_key": "pt/pt_BR/cadu/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/pt/pt_BR/cadu/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-pt_BR-cadu-medium-plain.mp3",
+   "polished": "piper/piper-pt_BR-cadu-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-pt_BR-cadu-medium-plain.mp3",
+    "gen_s": 0.75,
+    "audio_s": 5.35
+   },
+   "polished": {
+    "file": "piper/piper-pt_BR-cadu-medium-polished.mp3",
+    "gen_s": 0.85,
+    "audio_s": 5.7
+   }
+  },
+  "gen_s": 1.6,
+  "audio_s": 11.05,
+  "rtf": 0.145,
+  "status": "ok"
+ },
+ "piper-ro_RO-mihai-medium": {
+  "id": "piper-ro_RO-mihai-medium",
+  "engine": "piper",
+  "voice": "ro_RO-mihai-medium",
+  "voice_name": "mihai",
+  "speaker": null,
+  "language_code": "ro_RO",
+  "language": "Romanian",
+  "lang": "ro",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "ro/ro_RO/mihai/medium/ro_RO-mihai-medium.onnx",
+  "cfg_key": "ro/ro_RO/mihai/medium/ro_RO-mihai-medium.onnx.json",
+  "card_key": "ro/ro_RO/mihai/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ro/ro_RO/mihai/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ro_RO-mihai-medium-plain.mp3",
+   "polished": "piper/piper-ro_RO-mihai-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ro_RO-mihai-medium-plain.mp3",
+    "gen_s": 0.76,
+    "audio_s": 5.85
+   },
+   "polished": {
+    "file": "piper/piper-ro_RO-mihai-medium-polished.mp3",
+    "gen_s": 0.92,
+    "audio_s": 6.37
+   }
+  },
+  "gen_s": 1.68,
+  "audio_s": 12.23,
+  "rtf": 0.138,
+  "status": "ok"
+ },
+ "piper-ru_RU-denis-medium": {
+  "id": "piper-ru_RU-denis-medium",
+  "engine": "piper",
+  "voice": "ru_RU-denis-medium",
+  "voice_name": "denis",
+  "speaker": null,
+  "language_code": "ru_RU",
+  "language": "Russian",
+  "lang": "ru",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "ru/ru_RU/denis/medium/ru_RU-denis-medium.onnx",
+  "cfg_key": "ru/ru_RU/denis/medium/ru_RU-denis-medium.onnx.json",
+  "card_key": "ru/ru_RU/denis/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ru_RU-denis-medium-plain.mp3",
+   "polished": "piper/piper-ru_RU-denis-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ru_RU-denis-medium-plain.mp3",
+    "gen_s": 0.78,
+    "audio_s": 5.43
+   },
+   "polished": {
+    "file": "piper/piper-ru_RU-denis-medium-polished.mp3",
+    "gen_s": 0.89,
+    "audio_s": 5.67
+   }
+  },
+  "gen_s": 1.67,
+  "audio_s": 11.1,
+  "rtf": 0.15,
+  "status": "ok"
+ },
+ "piper-si_LK-google-medium": {
+  "id": "piper-si_LK-google-medium",
+  "engine": "piper",
+  "voice": "si_LK-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "si_LK",
+  "language": "Sinhala",
+  "lang": "si",
+  "quality": "medium",
+  "num_speakers": 11,
+  "onnx_key": "si/si_LK/google/medium/si_LK-google-medium.onnx",
+  "cfg_key": "si/si_LK/google/medium/si_LK-google-medium.onnx.json",
+  "card_key": "si/si_LK/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/si/si_LK/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-si_LK-google-medium-plain.mp3",
+   "polished": "piper/piper-si_LK-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-si_LK-google-medium-plain.mp3",
+    "gen_s": 0.85,
+    "audio_s": 6.48
+   },
+   "polished": {
+    "file": "piper/piper-si_LK-google-medium-polished.mp3",
+    "gen_s": 0.99,
+    "audio_s": 6.83
+   }
+  },
+  "gen_s": 1.84,
+  "audio_s": 13.31,
+  "rtf": 0.139,
+  "status": "ok"
+ },
+ "piper-sk_SK-lili-medium": {
+  "id": "piper-sk_SK-lili-medium",
+  "engine": "piper",
+  "voice": "sk_SK-lili-medium",
+  "voice_name": "lili",
+  "speaker": null,
+  "language_code": "sk_SK",
+  "language": "Slovak",
+  "lang": "sk",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "sk/sk_SK/lili/medium/sk_SK-lili-medium.onnx",
+  "cfg_key": "sk/sk_SK/lili/medium/sk_SK-lili-medium.onnx.json",
+  "card_key": "sk/sk_SK/lili/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/sk/sk_SK/lili/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-sk_SK-lili-medium-plain.mp3",
+   "polished": "piper/piper-sk_SK-lili-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-sk_SK-lili-medium-plain.mp3",
+    "gen_s": 0.79,
+    "audio_s": 5.5
+   },
+   "polished": {
+    "file": "piper/piper-sk_SK-lili-medium-polished.mp3",
+    "gen_s": 0.9,
+    "audio_s": 5.76
+   }
+  },
+  "gen_s": 1.69,
+  "audio_s": 11.26,
+  "rtf": 0.15,
+  "status": "ok"
+ },
+ "piper-sl_SI-artur-medium": {
+  "id": "piper-sl_SI-artur-medium",
+  "engine": "piper",
+  "voice": "sl_SI-artur-medium",
+  "voice_name": "artur",
+  "speaker": null,
+  "language_code": "sl_SI",
+  "language": "Slovenian",
+  "lang": "sl",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "sl/sl_SI/artur/medium/sl_SI-artur-medium.onnx",
+  "cfg_key": "sl/sl_SI/artur/medium/sl_SI-artur-medium.onnx.json",
+  "card_key": "sl/sl_SI/artur/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/sl/sl_SI/artur/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-sl_SI-artur-medium-plain.mp3",
+   "polished": "piper/piper-sl_SI-artur-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-sl_SI-artur-medium-plain.mp3",
+    "gen_s": 0.8,
+    "audio_s": 5.91
+   },
+   "polished": {
+    "file": "piper/piper-sl_SI-artur-medium-polished.mp3",
+    "gen_s": 0.91,
+    "audio_s": 5.67
+   }
+  },
+  "gen_s": 1.71,
+  "audio_s": 11.58,
+  "rtf": 0.148,
+  "status": "ok"
+ },
+ "piper-sq_AL-edon-medium": {
+  "id": "piper-sq_AL-edon-medium",
+  "engine": "piper",
+  "voice": "sq_AL-edon-medium",
+  "voice_name": "edon",
+  "speaker": null,
+  "language_code": "sq_AL",
+  "language": "Albanian",
+  "lang": "sq",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "sq/sq_AL/edon/medium/sq_AL-edon-medium.onnx",
+  "cfg_key": "sq/sq_AL/edon/medium/sq_AL-edon-medium.onnx.json",
+  "card_key": "sq/sq_AL/edon/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/sq/sq_AL/edon/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-sq_AL-edon-medium-plain.mp3",
+   "polished": "piper/piper-sq_AL-edon-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-sq_AL-edon-medium-plain.mp3",
+    "gen_s": 0.73,
+    "audio_s": 4.56
+   },
+   "polished": {
+    "file": "piper/piper-sq_AL-edon-medium-polished.mp3",
+    "gen_s": 0.87,
+    "audio_s": 4.86
+   }
+  },
+  "gen_s": 1.6,
+  "audio_s": 9.43,
+  "rtf": 0.17,
+  "status": "ok"
+ },
+ "piper-sr_RS-serbski_institut-medium": {
+  "id": "piper-sr_RS-serbski_institut-medium",
+  "engine": "piper",
+  "voice": "sr_RS-serbski_institut-medium",
+  "voice_name": "serbski_institut",
+  "speaker": null,
+  "language_code": "sr_RS",
+  "language": "Serbian",
+  "lang": "sr",
+  "quality": "medium",
+  "num_speakers": 2,
+  "onnx_key": "sr/sr_RS/serbski_institut/medium/sr_RS-serbski_institut-medium.onnx",
+  "cfg_key": "sr/sr_RS/serbski_institut/medium/sr_RS-serbski_institut-medium.onnx.json",
+  "card_key": "sr/sr_RS/serbski_institut/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/sr/sr_RS/serbski_institut/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-sr_RS-serbski_institut-medium-plain.mp3",
+   "polished": "piper/piper-sr_RS-serbski_institut-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-sr_RS-serbski_institut-medium-plain.mp3",
+    "gen_s": 0.98,
+    "audio_s": 10.01
+   },
+   "polished": {
+    "file": "piper/piper-sr_RS-serbski_institut-medium-polished.mp3",
+    "gen_s": 1.25,
+    "audio_s": 11.22
+   }
+  },
+  "gen_s": 2.24,
+  "audio_s": 21.22,
+  "rtf": 0.105,
+  "status": "ok"
+ },
+ "piper-st_ZA-google-medium": {
+  "id": "piper-st_ZA-google-medium",
+  "engine": "piper",
+  "voice": "st_ZA-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "st_ZA",
+  "language": "Sesotho",
+  "lang": "st",
+  "quality": "medium",
+  "num_speakers": 4,
+  "onnx_key": "st/st_ZA/google/medium/st_ZA-google-medium.onnx",
+  "cfg_key": "st/st_ZA/google/medium/st_ZA-google-medium.onnx.json",
+  "card_key": "st/st_ZA/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/st/st_ZA/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-st_ZA-google-medium-plain.mp3",
+   "polished": "piper/piper-st_ZA-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-st_ZA-google-medium-plain.mp3",
+    "gen_s": 0.82,
+    "audio_s": 5.28
+   },
+   "polished": {
+    "file": "piper/piper-st_ZA-google-medium-polished.mp3",
+    "gen_s": 0.96,
+    "audio_s": 5.62
+   }
+  },
+  "gen_s": 1.78,
+  "audio_s": 10.9,
+  "rtf": 0.163,
+  "status": "ok"
+ },
+ "piper-sv_SE-alma-medium": {
+  "id": "piper-sv_SE-alma-medium",
+  "engine": "piper",
+  "voice": "sv_SE-alma-medium",
+  "voice_name": "alma",
+  "speaker": null,
+  "language_code": "sv_SE",
+  "language": "Swedish",
+  "lang": "sv",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "sv/sv_SE/alma/medium/sv_SE-alma-medium.onnx",
+  "cfg_key": "sv/sv_SE/alma/medium/sv_SE-alma-medium.onnx.json",
+  "card_key": "sv/sv_SE/alma/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/sv/sv_SE/alma/medium",
+  "size_mb": 63.4,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-sv_SE-alma-medium-plain.mp3",
+   "polished": "piper/piper-sv_SE-alma-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-sv_SE-alma-medium-plain.mp3",
+    "gen_s": 0.91,
+    "audio_s": 4.69
+   },
+   "polished": {
+    "file": "piper/piper-sv_SE-alma-medium-polished.mp3",
+    "gen_s": 1.0,
+    "audio_s": 4.78
+   }
+  },
+  "gen_s": 1.92,
+  "audio_s": 9.47,
+  "rtf": 0.202,
+  "status": "ok"
+ },
+ "piper-sw_CD-lanfrica-medium": {
+  "id": "piper-sw_CD-lanfrica-medium",
+  "engine": "piper",
+  "voice": "sw_CD-lanfrica-medium",
+  "voice_name": "lanfrica",
+  "speaker": null,
+  "language_code": "sw_CD",
+  "language": "Swahili",
+  "lang": "sw",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "sw/sw_CD/lanfrica/medium/sw_CD-lanfrica-medium.onnx",
+  "cfg_key": "sw/sw_CD/lanfrica/medium/sw_CD-lanfrica-medium.onnx.json",
+  "card_key": "sw/sw_CD/lanfrica/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/sw/sw_CD/lanfrica/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-sw_CD-lanfrica-medium-plain.mp3",
+   "polished": "piper/piper-sw_CD-lanfrica-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-sw_CD-lanfrica-medium-plain.mp3",
+    "gen_s": 0.76,
+    "audio_s": 5.36
+   },
+   "polished": {
+    "file": "piper/piper-sw_CD-lanfrica-medium-polished.mp3",
+    "gen_s": 0.88,
+    "audio_s": 5.74
+   }
+  },
+  "gen_s": 1.64,
+  "audio_s": 11.1,
+  "rtf": 0.148,
+  "status": "ok"
+ },
+ "piper-ta_IN-google-medium": {
+  "id": "piper-ta_IN-google-medium",
+  "engine": "piper",
+  "voice": "ta_IN-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "ta_IN",
+  "language": "Tamil",
+  "lang": "ta",
+  "quality": "medium",
+  "num_speakers": 40,
+  "onnx_key": "ta/ta_IN/google/medium/ta_IN-google-medium.onnx",
+  "cfg_key": "ta/ta_IN/google/medium/ta_IN-google-medium.onnx.json",
+  "card_key": "ta/ta_IN/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ta/ta_IN/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ta_IN-google-medium-plain.mp3",
+   "polished": "piper/piper-ta_IN-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ta_IN-google-medium-plain.mp3",
+    "gen_s": 0.82,
+    "audio_s": 6.37
+   },
+   "polished": {
+    "file": "piper/piper-ta_IN-google-medium-polished.mp3",
+    "gen_s": 0.98,
+    "audio_s": 7.02
+   }
+  },
+  "gen_s": 1.79,
+  "audio_s": 13.4,
+  "rtf": 0.134,
+  "status": "ok"
+ },
+ "piper-te_IN-google-medium": {
+  "id": "piper-te_IN-google-medium",
+  "engine": "piper",
+  "voice": "te_IN-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "te_IN",
+  "language": "Telugu",
+  "lang": "te",
+  "quality": "medium",
+  "num_speakers": 39,
+  "onnx_key": "te/te_IN/google/medium/te_IN-google-medium.onnx",
+  "cfg_key": "te/te_IN/google/medium/te_IN-google-medium.onnx.json",
+  "card_key": "te/te_IN/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/te/te_IN/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-te_IN-google-medium-plain.mp3",
+   "polished": "piper/piper-te_IN-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-te_IN-google-medium-plain.mp3",
+    "gen_s": 0.81,
+    "audio_s": 5.67
+   },
+   "polished": {
+    "file": "piper/piper-te_IN-google-medium-polished.mp3",
+    "gen_s": 0.99,
+    "audio_s": 6.43
+   }
+  },
+  "gen_s": 1.8,
+  "audio_s": 12.1,
+  "rtf": 0.149,
+  "status": "ok"
+ },
+ "piper-th_TH-tsync2-medium": {
+  "id": "piper-th_TH-tsync2-medium",
+  "engine": "piper",
+  "voice": "th_TH-tsync2-medium",
+  "voice_name": "tsync2",
+  "speaker": null,
+  "language_code": "th_TH",
+  "language": "Thai",
+  "lang": "th",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "th/th_TH/tsync2/medium/th_TH-tsync2-medium.onnx",
+  "cfg_key": "th/th_TH/tsync2/medium/th_TH-tsync2-medium.onnx.json",
+  "card_key": "th/th_TH/tsync2/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/th/th_TH/tsync2/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {},
+  "done_variants": {},
+  "gen_s": 0.0,
+  "audio_s": 0.0,
+  "rtf": null,
+  "status": "failed",
+  "error": "piper: xpr>\n    for audio_chunk in voice.synthesize(line, syn_config)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/piper_tts/voice.py\", line 469, in synthesize\n    sentence_phonemes = self.phonemize(text)\n                        ^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/piper_tts/voice.py\", line 342, in phonemize\n    phonemizer = ThaiPhonemizer()\n                 ^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-pac"
+ },
+ "piper-tn_ZA-google-medium": {
+  "id": "piper-tn_ZA-google-medium",
+  "engine": "piper",
+  "voice": "tn_ZA-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "tn_ZA",
+  "language": "Tswana",
+  "lang": "tn",
+  "quality": "medium",
+  "num_speakers": 4,
+  "onnx_key": "tn/tn_ZA/google/medium/tn_ZA-google-medium.onnx",
+  "cfg_key": "tn/tn_ZA/google/medium/tn_ZA-google-medium.onnx.json",
+  "card_key": "tn/tn_ZA/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/tn/tn_ZA/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-tn_ZA-google-medium-plain.mp3",
+   "polished": "piper/piper-tn_ZA-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-tn_ZA-google-medium-plain.mp3",
+    "gen_s": 0.78,
+    "audio_s": 5.06
+   },
+   "polished": {
+    "file": "piper/piper-tn_ZA-google-medium-polished.mp3",
+    "gen_s": 0.89,
+    "audio_s": 5.45
+   }
+  },
+  "gen_s": 1.67,
+  "audio_s": 10.51,
+  "rtf": 0.159,
+  "status": "ok"
+ },
+ "piper-tr_TR-dfki-medium": {
+  "id": "piper-tr_TR-dfki-medium",
+  "engine": "piper",
+  "voice": "tr_TR-dfki-medium",
+  "voice_name": "dfki",
+  "speaker": null,
+  "language_code": "tr_TR",
+  "language": "Turkish",
+  "lang": "tr",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "tr/tr_TR/dfki/medium/tr_TR-dfki-medium.onnx",
+  "cfg_key": "tr/tr_TR/dfki/medium/tr_TR-dfki-medium.onnx.json",
+  "card_key": "tr/tr_TR/dfki/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/tr/tr_TR/dfki/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-tr_TR-dfki-medium-plain.mp3",
+   "polished": "piper/piper-tr_TR-dfki-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-tr_TR-dfki-medium-plain.mp3",
+    "gen_s": 0.79,
+    "audio_s": 5.65
+   },
+   "polished": {
+    "file": "piper/piper-tr_TR-dfki-medium-polished.mp3",
+    "gen_s": 0.95,
+    "audio_s": 6.13
+   }
+  },
+  "gen_s": 1.74,
+  "audio_s": 11.78,
+  "rtf": 0.148,
+  "status": "ok"
+ },
+ "piper-tt_RU-issai_female-medium": {
+  "id": "piper-tt_RU-issai_female-medium",
+  "engine": "piper",
+  "voice": "tt_RU-issai_female-medium",
+  "voice_name": "issai_female",
+  "speaker": null,
+  "language_code": "tt_RU",
+  "language": "Tatar",
+  "lang": "tt",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "tt/tt_RU/issai_female/medium/tt_RU-issai_female-medium.onnx",
+  "cfg_key": "tt/tt_RU/issai_female/medium/tt_RU-issai_female-medium.onnx.json",
+  "card_key": "tt/tt_RU/issai_female/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/tt/tt_RU/issai_female/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-tt_RU-issai_female-medium-plain.mp3",
+   "polished": "piper/piper-tt_RU-issai_female-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-tt_RU-issai_female-medium-plain.mp3",
+    "gen_s": 0.97,
+    "audio_s": 10.17
+   },
+   "polished": {
+    "file": "piper/piper-tt_RU-issai_female-medium-polished.mp3",
+    "gen_s": 1.17,
+    "audio_s": 10.79
+   }
+  },
+  "gen_s": 2.14,
+  "audio_s": 20.96,
+  "rtf": 0.102,
+  "status": "ok"
+ },
+ "piper-uk_UA-mykyta-high": {
+  "id": "piper-uk_UA-mykyta-high",
+  "engine": "piper",
+  "voice": "uk_UA-mykyta-high",
+  "voice_name": "mykyta",
+  "speaker": null,
+  "language_code": "uk_UA",
+  "language": "Ukrainian",
+  "lang": "uk",
+  "quality": "high",
+  "num_speakers": 1,
+  "onnx_key": "uk/uk_UA/mykyta/high/uk_UA-mykyta-high.onnx",
+  "cfg_key": "uk/uk_UA/mykyta/high/uk_UA-mykyta-high.onnx.json",
+  "card_key": "uk/uk_UA/mykyta/high/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/uk/uk_UA/mykyta/high",
+  "size_mb": 114.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-uk_UA-mykyta-high-plain.mp3",
+   "polished": "piper/piper-uk_UA-mykyta-high-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-uk_UA-mykyta-high-plain.mp3",
+    "gen_s": 2.91,
+    "audio_s": 7.28
+   },
+   "polished": {
+    "file": "piper/piper-uk_UA-mykyta-high-polished.mp3",
+    "gen_s": 3.15,
+    "audio_s": 7.8
+   }
+  },
+  "gen_s": 6.06,
+  "audio_s": 15.08,
+  "rtf": 0.402,
+  "status": "ok"
+ },
+ "piper-ur_PK-aegis_female-medium": {
+  "id": "piper-ur_PK-aegis_female-medium",
+  "engine": "piper",
+  "voice": "ur_PK-aegis_female-medium",
+  "voice_name": "aegis_female",
+  "speaker": null,
+  "language_code": "ur_PK",
+  "language": "Urdu",
+  "lang": "ur",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "ur/ur_PK/aegis_female/medium/ur_PK-aegis_female-medium.onnx",
+  "cfg_key": "ur/ur_PK/aegis_female/medium/ur_PK-aegis_female-medium.onnx.json",
+  "card_key": "ur/ur_PK/aegis_female/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/ur/ur_PK/aegis_female/medium",
+  "size_mb": 63.5,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-ur_PK-aegis_female-medium-plain.mp3",
+   "polished": "piper/piper-ur_PK-aegis_female-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-ur_PK-aegis_female-medium-plain.mp3",
+    "gen_s": 0.95,
+    "audio_s": 5.89
+   },
+   "polished": {
+    "file": "piper/piper-ur_PK-aegis_female-medium-polished.mp3",
+    "gen_s": 1.07,
+    "audio_s": 5.45
+   }
+  },
+  "gen_s": 2.03,
+  "audio_s": 11.33,
+  "rtf": 0.179,
+  "status": "ok"
+ },
+ "piper-vi_VN-vais1000-medium": {
+  "id": "piper-vi_VN-vais1000-medium",
+  "engine": "piper",
+  "voice": "vi_VN-vais1000-medium",
+  "voice_name": "vais1000",
+  "speaker": null,
+  "language_code": "vi_VN",
+  "language": "Vietnamese",
+  "lang": "vi",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "vi/vi_VN/vais1000/medium/vi_VN-vais1000-medium.onnx",
+  "cfg_key": "vi/vi_VN/vais1000/medium/vi_VN-vais1000-medium.onnx.json",
+  "card_key": "vi/vi_VN/vais1000/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-vi_VN-vais1000-medium-plain.mp3",
+   "polished": "piper/piper-vi_VN-vais1000-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-vi_VN-vais1000-medium-plain.mp3",
+    "gen_s": 0.73,
+    "audio_s": 3.63
+   },
+   "polished": {
+    "file": "piper/piper-vi_VN-vais1000-medium-polished.mp3",
+    "gen_s": 0.82,
+    "audio_s": 3.69
+   }
+  },
+  "gen_s": 1.56,
+  "audio_s": 7.33,
+  "rtf": 0.212,
+  "status": "ok"
+ },
+ "piper-xh_ZA-google-medium": {
+  "id": "piper-xh_ZA-google-medium",
+  "engine": "piper",
+  "voice": "xh_ZA-google-medium",
+  "voice_name": "google",
+  "speaker": null,
+  "language_code": "xh_ZA",
+  "language": "Xhosa",
+  "lang": "xh",
+  "quality": "medium",
+  "num_speakers": 7,
+  "onnx_key": "xh/xh_ZA/google/medium/xh_ZA-google-medium.onnx",
+  "cfg_key": "xh/xh_ZA/google/medium/xh_ZA-google-medium.onnx.json",
+  "card_key": "xh/xh_ZA/google/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/xh/xh_ZA/google/medium",
+  "size_mb": 76.8,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-xh_ZA-google-medium-plain.mp3",
+   "polished": "piper/piper-xh_ZA-google-medium-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-xh_ZA-google-medium-plain.mp3",
+    "gen_s": 0.77,
+    "audio_s": 4.68
+   },
+   "polished": {
+    "file": "piper/piper-xh_ZA-google-medium-polished.mp3",
+    "gen_s": 0.88,
+    "audio_s": 5.18
+   }
+  },
+  "gen_s": 1.64,
+  "audio_s": 9.86,
+  "rtf": 0.167,
+  "status": "ok"
+ },
+ "piper-zh_CN-chaowen-medium": {
+  "id": "piper-zh_CN-chaowen-medium",
+  "engine": "piper",
+  "voice": "zh_CN-chaowen-medium",
+  "voice_name": "chaowen",
+  "speaker": null,
+  "language_code": "zh_CN",
+  "language": "Chinese",
+  "lang": "zh",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "zh/zh_CN/chaowen/medium/zh_CN-chaowen-medium.onnx",
+  "cfg_key": "zh/zh_CN/chaowen/medium/zh_CN-chaowen-medium.onnx.json",
+  "card_key": "zh/zh_CN/chaowen/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/zh/zh_CN/chaowen/medium",
+  "size_mb": 63.2,
+  "approx": false,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {},
+  "done_variants": {},
+  "gen_s": 0.0,
+  "audio_s": 0.0,
+  "rtf": null,
+  "status": "failed",
+  "error": "piper: ib/python3.12/site-packages/piper_tts/__main__.py\", line 205, in <genexpr>\n    for audio_chunk in voice.synthesize(line, syn_config)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/piper_tts/voice.py\", line 469, in synthesize\n    sentence_phonemes = self.phonemize(text)\n                        ^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/piper_tts/voice.py\", line 304, in phonemize\n    from .phonemize_chinese import ChinesePhonemizer\n  File \"/opt/hos"
+ },
+ "piper-sr_RS-serbski_institut-medium-hr-approx": {
+  "id": "piper-sr_RS-serbski_institut-medium-hr-approx",
+  "engine": "piper",
+  "voice": "sr_RS-serbski_institut-medium",
+  "voice_name": "serbski_institut",
+  "speaker": null,
+  "language_code": "sr_RS",
+  "language": "Serbian",
+  "lang": "hr",
+  "quality": "medium",
+  "num_speakers": 2,
+  "onnx_key": "sr/sr_RS/serbski_institut/medium/sr_RS-serbski_institut-medium.onnx",
+  "cfg_key": "sr/sr_RS/serbski_institut/medium/sr_RS-serbski_institut-medium.onnx.json",
+  "card_key": "sr/sr_RS/serbski_institut/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/sr/sr_RS/serbski_institut/medium",
+  "size_mb": 76.8,
+  "approx": true,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-sr_RS-serbski_institut-medium-hr-approx-plain.mp3",
+   "polished": "piper/piper-sr_RS-serbski_institut-medium-hr-approx-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-sr_RS-serbski_institut-medium-hr-approx-plain.mp3",
+    "gen_s": 1.01,
+    "audio_s": 10.39
+   },
+   "polished": {
+    "file": "piper/piper-sr_RS-serbski_institut-medium-hr-approx-polished.mp3",
+    "gen_s": 1.2,
+    "audio_s": 10.84
+   }
+  },
+  "gen_s": 2.21,
+  "audio_s": 21.23,
+  "rtf": 0.104,
+  "status": "ok"
+ },
+ "piper-sl_SI-artur-medium-hr-approx": {
+  "id": "piper-sl_SI-artur-medium-hr-approx",
+  "engine": "piper",
+  "voice": "sl_SI-artur-medium",
+  "voice_name": "artur",
+  "speaker": null,
+  "language_code": "sl_SI",
+  "language": "Slovenian",
+  "lang": "hr",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "sl/sl_SI/artur/medium/sl_SI-artur-medium.onnx",
+  "cfg_key": "sl/sl_SI/artur/medium/sl_SI-artur-medium.onnx.json",
+  "card_key": "sl/sl_SI/artur/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/sl/sl_SI/artur/medium",
+  "size_mb": 63.2,
+  "approx": true,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-sl_SI-artur-medium-hr-approx-plain.mp3",
+   "polished": "piper/piper-sl_SI-artur-medium-hr-approx-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-sl_SI-artur-medium-hr-approx-plain.mp3",
+    "gen_s": 0.8,
+    "audio_s": 5.32
+   },
+   "polished": {
+    "file": "piper/piper-sl_SI-artur-medium-hr-approx-polished.mp3",
+    "gen_s": 0.9,
+    "audio_s": 5.28
+   }
+  },
+  "gen_s": 1.7,
+  "audio_s": 10.6,
+  "rtf": 0.161,
+  "status": "ok"
+ },
+ "piper-sk_SK-lili-medium-hr-approx": {
+  "id": "piper-sk_SK-lili-medium-hr-approx",
+  "engine": "piper",
+  "voice": "sk_SK-lili-medium",
+  "voice_name": "lili",
+  "speaker": null,
+  "language_code": "sk_SK",
+  "language": "Slovak",
+  "lang": "hr",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "sk/sk_SK/lili/medium/sk_SK-lili-medium.onnx",
+  "cfg_key": "sk/sk_SK/lili/medium/sk_SK-lili-medium.onnx.json",
+  "card_key": "sk/sk_SK/lili/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/sk/sk_SK/lili/medium",
+  "size_mb": 63.2,
+  "approx": true,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-sk_SK-lili-medium-hr-approx-plain.mp3",
+   "polished": "piper/piper-sk_SK-lili-medium-hr-approx-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-sk_SK-lili-medium-hr-approx-plain.mp3",
+    "gen_s": 0.8,
+    "audio_s": 5.42
+   },
+   "polished": {
+    "file": "piper/piper-sk_SK-lili-medium-hr-approx-polished.mp3",
+    "gen_s": 0.93,
+    "audio_s": 5.87
+   }
+  },
+  "gen_s": 1.74,
+  "audio_s": 11.3,
+  "rtf": 0.154,
+  "status": "ok"
+ },
+ "piper-cs_CZ-jirka-medium-hr-approx": {
+  "id": "piper-cs_CZ-jirka-medium-hr-approx",
+  "engine": "piper",
+  "voice": "cs_CZ-jirka-medium",
+  "voice_name": "jirka",
+  "speaker": null,
+  "language_code": "cs_CZ",
+  "language": "Czech",
+  "lang": "hr",
+  "quality": "medium",
+  "num_speakers": 1,
+  "onnx_key": "cs/cs_CZ/jirka/medium/cs_CZ-jirka-medium.onnx",
+  "cfg_key": "cs/cs_CZ/jirka/medium/cs_CZ-jirka-medium.onnx.json",
+  "card_key": "cs/cs_CZ/jirka/medium/MODEL_CARD",
+  "source_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/cs/cs_CZ/jirka/medium",
+  "size_mb": 63.2,
+  "approx": true,
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "files": {
+   "plain": "piper/piper-cs_CZ-jirka-medium-hr-approx-plain.mp3",
+   "polished": "piper/piper-cs_CZ-jirka-medium-hr-approx-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "piper/piper-cs_CZ-jirka-medium-hr-approx-plain.mp3",
+    "gen_s": 0.92,
+    "audio_s": 8.58
+   },
+   "polished": {
+    "file": "piper/piper-cs_CZ-jirka-medium-hr-approx-polished.mp3",
+    "gen_s": 1.09,
+    "audio_s": 9.06
+   }
+  },
+  "gen_s": 2.01,
+  "audio_s": 17.64,
+  "rtf": 0.114,
+  "status": "ok"
+ },
+ "kokoro-af_alloy": {
+  "id": "kokoro-af_alloy",
+  "engine": "kokoro",
+  "voice": "af_alloy",
+  "voice_name": "af_alloy",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_alloy-plain.mp3",
+   "tuned": "kokoro/kokoro-af_alloy-tuned.mp3",
+   "polished": "kokoro/kokoro-af_alloy-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_alloy-plain.mp3",
+    "gen_s": 7.16,
+    "audio_s": 19.33
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_alloy-tuned.mp3",
+    "gen_s": 7.06,
+    "audio_s": 19.73
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_alloy-polished.mp3",
+    "gen_s": 7.48,
+    "audio_s": 19.73
+   }
+  },
+  "gen_s": 21.7,
+  "audio_s": 58.79,
+  "rtf": 0.369,
+  "status": "ok"
+ },
+ "kokoro-af_aoede": {
+  "id": "kokoro-af_aoede",
+  "engine": "kokoro",
+  "voice": "af_aoede",
+  "voice_name": "af_aoede",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_aoede-plain.mp3",
+   "tuned": "kokoro/kokoro-af_aoede-tuned.mp3",
+   "polished": "kokoro/kokoro-af_aoede-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_aoede-plain.mp3",
+    "gen_s": 7.56,
+    "audio_s": 20.97
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_aoede-tuned.mp3",
+    "gen_s": 7.74,
+    "audio_s": 21.1
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_aoede-polished.mp3",
+    "gen_s": 8.03,
+    "audio_s": 21.1
+   }
+  },
+  "gen_s": 23.33,
+  "audio_s": 63.17,
+  "rtf": 0.369,
+  "status": "ok"
+ },
+ "kokoro-af_bella": {
+  "id": "kokoro-af_bella",
+  "engine": "kokoro",
+  "voice": "af_bella",
+  "voice_name": "af_bella",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_bella-plain.mp3",
+   "tuned": "kokoro/kokoro-af_bella-tuned.mp3",
+   "polished": "kokoro/kokoro-af_bella-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_bella-plain.mp3",
+    "gen_s": 8.79,
+    "audio_s": 23.89
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_bella-tuned.mp3",
+    "gen_s": 8.94,
+    "audio_s": 23.98
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_bella-polished.mp3",
+    "gen_s": 9.27,
+    "audio_s": 23.98
+   }
+  },
+  "gen_s": 27.0,
+  "audio_s": 71.85,
+  "rtf": 0.376,
+  "status": "ok"
+ },
+ "kokoro-af_heart": {
+  "id": "kokoro-af_heart",
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "voice_name": "af_heart",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_heart-plain.mp3",
+   "tuned": "kokoro/kokoro-af_heart-tuned.mp3",
+   "polished": "kokoro/kokoro-af_heart-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_heart-plain.mp3",
+    "gen_s": 8.41,
+    "audio_s": 22.74
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_heart-tuned.mp3",
+    "gen_s": 8.13,
+    "audio_s": 22.93
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_heart-polished.mp3",
+    "gen_s": 8.47,
+    "audio_s": 22.93
+   }
+  },
+  "gen_s": 25.01,
+  "audio_s": 68.61,
+  "rtf": 0.364,
+  "status": "ok"
+ },
+ "kokoro-af_jessica": {
+  "id": "kokoro-af_jessica",
+  "engine": "kokoro",
+  "voice": "af_jessica",
+  "voice_name": "af_jessica",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_jessica-plain.mp3",
+   "tuned": "kokoro/kokoro-af_jessica-tuned.mp3",
+   "polished": "kokoro/kokoro-af_jessica-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_jessica-plain.mp3",
+    "gen_s": 6.73,
+    "audio_s": 18.5
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_jessica-tuned.mp3",
+    "gen_s": 6.63,
+    "audio_s": 18.71
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_jessica-polished.mp3",
+    "gen_s": 6.85,
+    "audio_s": 18.71
+   }
+  },
+  "gen_s": 20.2,
+  "audio_s": 55.91,
+  "rtf": 0.361,
+  "status": "ok"
+ },
+ "kokoro-af_kore": {
+  "id": "kokoro-af_kore",
+  "engine": "kokoro",
+  "voice": "af_kore",
+  "voice_name": "af_kore",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_kore-plain.mp3",
+   "tuned": "kokoro/kokoro-af_kore-tuned.mp3",
+   "polished": "kokoro/kokoro-af_kore-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_kore-plain.mp3",
+    "gen_s": 6.99,
+    "audio_s": 19.5
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_kore-tuned.mp3",
+    "gen_s": 7.01,
+    "audio_s": 19.9
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_kore-polished.mp3",
+    "gen_s": 7.43,
+    "audio_s": 19.9
+   }
+  },
+  "gen_s": 21.43,
+  "audio_s": 59.31,
+  "rtf": 0.361,
+  "status": "ok"
+ },
+ "kokoro-af_nicole": {
+  "id": "kokoro-af_nicole",
+  "engine": "kokoro",
+  "voice": "af_nicole",
+  "voice_name": "af_nicole",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_nicole-plain.mp3",
+   "tuned": "kokoro/kokoro-af_nicole-tuned.mp3",
+   "polished": "kokoro/kokoro-af_nicole-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_nicole-plain.mp3",
+    "gen_s": 12.65,
+    "audio_s": 35.86
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_nicole-tuned.mp3",
+    "gen_s": 12.86,
+    "audio_s": 36.69
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_nicole-polished.mp3",
+    "gen_s": 13.27,
+    "audio_s": 36.69
+   }
+  },
+  "gen_s": 38.78,
+  "audio_s": 109.25,
+  "rtf": 0.355,
+  "status": "ok"
+ },
+ "kokoro-af_nova": {
+  "id": "kokoro-af_nova",
+  "engine": "kokoro",
+  "voice": "af_nova",
+  "voice_name": "af_nova",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_nova-plain.mp3",
+   "tuned": "kokoro/kokoro-af_nova-tuned.mp3",
+   "polished": "kokoro/kokoro-af_nova-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_nova-plain.mp3",
+    "gen_s": 6.91,
+    "audio_s": 19.22
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_nova-tuned.mp3",
+    "gen_s": 6.89,
+    "audio_s": 19.56
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_nova-polished.mp3",
+    "gen_s": 7.35,
+    "audio_s": 19.56
+   }
+  },
+  "gen_s": 21.15,
+  "audio_s": 58.35,
+  "rtf": 0.363,
+  "status": "ok"
+ },
+ "kokoro-af_river": {
+  "id": "kokoro-af_river",
+  "engine": "kokoro",
+  "voice": "af_river",
+  "voice_name": "af_river",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_river-plain.mp3",
+   "tuned": "kokoro/kokoro-af_river-tuned.mp3",
+   "polished": "kokoro/kokoro-af_river-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_river-plain.mp3",
+    "gen_s": 6.61,
+    "audio_s": 18.54
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_river-tuned.mp3",
+    "gen_s": 6.44,
+    "audio_s": 18.67
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_river-polished.mp3",
+    "gen_s": 6.77,
+    "audio_s": 18.67
+   }
+  },
+  "gen_s": 19.81,
+  "audio_s": 55.87,
+  "rtf": 0.355,
+  "status": "ok"
+ },
+ "kokoro-af_sarah": {
+  "id": "kokoro-af_sarah",
+  "engine": "kokoro",
+  "voice": "af_sarah",
+  "voice_name": "af_sarah",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_sarah-plain.mp3",
+   "tuned": "kokoro/kokoro-af_sarah-tuned.mp3",
+   "polished": "kokoro/kokoro-af_sarah-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_sarah-plain.mp3",
+    "gen_s": 7.98,
+    "audio_s": 22.21
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_sarah-tuned.mp3",
+    "gen_s": 8.05,
+    "audio_s": 22.29
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_sarah-polished.mp3",
+    "gen_s": 8.35,
+    "audio_s": 22.29
+   }
+  },
+  "gen_s": 24.38,
+  "audio_s": 66.79,
+  "rtf": 0.365,
+  "status": "ok"
+ },
+ "kokoro-af_sky": {
+  "id": "kokoro-af_sky",
+  "engine": "kokoro",
+  "voice": "af_sky",
+  "voice_name": "af_sky",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-af_sky-plain.mp3",
+   "tuned": "kokoro/kokoro-af_sky-tuned.mp3",
+   "polished": "kokoro/kokoro-af_sky-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-af_sky-plain.mp3",
+    "gen_s": 7.5,
+    "audio_s": 21.14
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-af_sky-tuned.mp3",
+    "gen_s": 7.46,
+    "audio_s": 21.12
+   },
+   "polished": {
+    "file": "kokoro/kokoro-af_sky-polished.mp3",
+    "gen_s": 7.81,
+    "audio_s": 21.12
+   }
+  },
+  "gen_s": 22.78,
+  "audio_s": 63.38,
+  "rtf": 0.359,
+  "status": "ok"
+ },
+ "kokoro-bf_alice": {
+  "id": "kokoro-bf_alice",
+  "engine": "kokoro",
+  "voice": "bf_alice",
+  "voice_name": "bf_alice",
+  "speaker": null,
+  "language_code": "en-gb",
+  "language": "English (GB)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-gb",
+  "files": {
+   "plain": "kokoro/kokoro-bf_alice-plain.mp3",
+   "tuned": "kokoro/kokoro-bf_alice-tuned.mp3",
+   "polished": "kokoro/kokoro-bf_alice-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-bf_alice-plain.mp3",
+    "gen_s": 7.36,
+    "audio_s": 20.71
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-bf_alice-tuned.mp3",
+    "gen_s": 7.35,
+    "audio_s": 20.54
+   },
+   "polished": {
+    "file": "kokoro/kokoro-bf_alice-polished.mp3",
+    "gen_s": 7.6,
+    "audio_s": 20.54
+   }
+  },
+  "gen_s": 22.31,
+  "audio_s": 61.8,
+  "rtf": 0.361,
+  "status": "ok"
+ },
+ "kokoro-bf_emma": {
+  "id": "kokoro-bf_emma",
+  "engine": "kokoro",
+  "voice": "bf_emma",
+  "voice_name": "bf_emma",
+  "speaker": null,
+  "language_code": "en-gb",
+  "language": "English (GB)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-gb",
+  "files": {
+   "plain": "kokoro/kokoro-bf_emma-plain.mp3",
+   "tuned": "kokoro/kokoro-bf_emma-tuned.mp3",
+   "polished": "kokoro/kokoro-bf_emma-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-bf_emma-plain.mp3",
+    "gen_s": 7.84,
+    "audio_s": 21.91
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-bf_emma-tuned.mp3",
+    "gen_s": 7.45,
+    "audio_s": 21.29
+   },
+   "polished": {
+    "file": "kokoro/kokoro-bf_emma-polished.mp3",
+    "gen_s": 7.85,
+    "audio_s": 21.29
+   }
+  },
+  "gen_s": 23.13,
+  "audio_s": 64.49,
+  "rtf": 0.359,
+  "status": "ok"
+ },
+ "kokoro-bf_isabella": {
+  "id": "kokoro-bf_isabella",
+  "engine": "kokoro",
+  "voice": "bf_isabella",
+  "voice_name": "bf_isabella",
+  "speaker": null,
+  "language_code": "en-gb",
+  "language": "English (GB)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-gb",
+  "files": {
+   "plain": "kokoro/kokoro-bf_isabella-plain.mp3",
+   "tuned": "kokoro/kokoro-bf_isabella-tuned.mp3",
+   "polished": "kokoro/kokoro-bf_isabella-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-bf_isabella-plain.mp3",
+    "gen_s": 7.88,
+    "audio_s": 22.14
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-bf_isabella-tuned.mp3",
+    "gen_s": 7.8,
+    "audio_s": 21.5
+   },
+   "polished": {
+    "file": "kokoro/kokoro-bf_isabella-polished.mp3",
+    "gen_s": 8.2,
+    "audio_s": 21.5
+   }
+  },
+  "gen_s": 23.88,
+  "audio_s": 65.15,
+  "rtf": 0.367,
+  "status": "ok"
+ },
+ "kokoro-bf_lily": {
+  "id": "kokoro-bf_lily",
+  "engine": "kokoro",
+  "voice": "bf_lily",
+  "voice_name": "bf_lily",
+  "speaker": null,
+  "language_code": "en-gb",
+  "language": "English (GB)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-gb",
+  "files": {
+   "plain": "kokoro/kokoro-bf_lily-plain.mp3",
+   "tuned": "kokoro/kokoro-bf_lily-tuned.mp3",
+   "polished": "kokoro/kokoro-bf_lily-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-bf_lily-plain.mp3",
+    "gen_s": 7.59,
+    "audio_s": 20.99
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-bf_lily-tuned.mp3",
+    "gen_s": 7.55,
+    "audio_s": 20.71
+   },
+   "polished": {
+    "file": "kokoro/kokoro-bf_lily-polished.mp3",
+    "gen_s": 7.73,
+    "audio_s": 20.71
+   }
+  },
+  "gen_s": 22.86,
+  "audio_s": 62.42,
+  "rtf": 0.366,
+  "status": "ok"
+ },
+ "kokoro-am_adam": {
+  "id": "kokoro-am_adam",
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "voice_name": "am_adam",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-am_adam-plain.mp3",
+   "tuned": "kokoro/kokoro-am_adam-tuned.mp3",
+   "polished": "kokoro/kokoro-am_adam-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-am_adam-plain.mp3",
+    "gen_s": 7.71,
+    "audio_s": 21.42
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-am_adam-tuned.mp3",
+    "gen_s": 7.75,
+    "audio_s": 21.63
+   },
+   "polished": {
+    "file": "kokoro/kokoro-am_adam-polished.mp3",
+    "gen_s": 8.24,
+    "audio_s": 21.63
+   }
+  },
+  "gen_s": 23.71,
+  "audio_s": 64.68,
+  "rtf": 0.367,
+  "status": "ok"
+ },
+ "kokoro-am_echo": {
+  "id": "kokoro-am_echo",
+  "engine": "kokoro",
+  "voice": "am_echo",
+  "voice_name": "am_echo",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-am_echo-plain.mp3",
+   "tuned": "kokoro/kokoro-am_echo-tuned.mp3",
+   "polished": "kokoro/kokoro-am_echo-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-am_echo-plain.mp3",
+    "gen_s": 7.16,
+    "audio_s": 19.82
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-am_echo-tuned.mp3",
+    "gen_s": 6.77,
+    "audio_s": 19.84
+   },
+   "polished": {
+    "file": "kokoro/kokoro-am_echo-polished.mp3",
+    "gen_s": 7.12,
+    "audio_s": 19.84
+   }
+  },
+  "gen_s": 21.05,
+  "audio_s": 59.5,
+  "rtf": 0.354,
+  "status": "ok"
+ },
+ "kokoro-am_eric": {
+  "id": "kokoro-am_eric",
+  "engine": "kokoro",
+  "voice": "am_eric",
+  "voice_name": "am_eric",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-am_eric-plain.mp3",
+   "tuned": "kokoro/kokoro-am_eric-tuned.mp3",
+   "polished": "kokoro/kokoro-am_eric-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-am_eric-plain.mp3",
+    "gen_s": 6.57,
+    "audio_s": 18.15
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-am_eric-tuned.mp3",
+    "gen_s": 6.4,
+    "audio_s": 18.41
+   },
+   "polished": {
+    "file": "kokoro/kokoro-am_eric-polished.mp3",
+    "gen_s": 6.59,
+    "audio_s": 18.41
+   }
+  },
+  "gen_s": 19.57,
+  "audio_s": 54.98,
+  "rtf": 0.356,
+  "status": "ok"
+ },
+ "kokoro-am_fenrir": {
+  "id": "kokoro-am_fenrir",
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "voice_name": "am_fenrir",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-am_fenrir-plain.mp3",
+   "tuned": "kokoro/kokoro-am_fenrir-tuned.mp3",
+   "polished": "kokoro/kokoro-am_fenrir-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-am_fenrir-plain.mp3",
+    "gen_s": 6.85,
+    "audio_s": 19.14
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-am_fenrir-tuned.mp3",
+    "gen_s": 6.97,
+    "audio_s": 19.48
+   },
+   "polished": {
+    "file": "kokoro/kokoro-am_fenrir-polished.mp3",
+    "gen_s": 7.3,
+    "audio_s": 19.48
+   }
+  },
+  "gen_s": 21.12,
+  "audio_s": 58.09,
+  "rtf": 0.364,
+  "status": "ok"
+ },
+ "kokoro-am_liam": {
+  "id": "kokoro-am_liam",
+  "engine": "kokoro",
+  "voice": "am_liam",
+  "voice_name": "am_liam",
+  "speaker": null,
+  "language_code": "en-us",
+  "language": "English (US)",
+  "lang": "en",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "tuned",
+   "polished"
+  ],
+  "lang_code_kokoro": "en-us",
+  "files": {
+   "plain": "kokoro/kokoro-am_liam-plain.mp3",
+   "tuned": "kokoro/kokoro-am_liam-tuned.mp3",
+   "polished": "kokoro/kokoro-am_liam-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-am_liam-plain.mp3",
+    "gen_s": 6.8,
+    "audio_s": 19.14
+   },
+   "tuned": {
+    "file": "kokoro/kokoro-am_liam-tuned.mp3",
+    "gen_s": 6.84,
+    "audio_s": 19.09
+   },
+   "polished": {
+    "file": "kokoro/kokoro-am_liam-polished.mp3",
+    "gen_s": 7.2,
+    "audio_s": 19.09
+   }
+  },
+  "gen_s": 20.85,
+  "audio_s": 57.32,
+  "rtf": 0.364,
+  "status": "ok"
+ },
+ "kokoro-ff_siwis": {
+  "id": "kokoro-ff_siwis",
+  "engine": "kokoro",
+  "voice": "ff_siwis",
+  "voice_name": "ff_siwis",
+  "speaker": null,
+  "language_code": "fr-fr",
+  "language": "French",
+  "lang": "fr",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "lang_code_kokoro": "fr-fr",
+  "files": {
+   "plain": "kokoro/kokoro-ff_siwis-plain.mp3",
+   "polished": "kokoro/kokoro-ff_siwis-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-ff_siwis-plain.mp3",
+    "gen_s": 1.81,
+    "audio_s": 4.89
+   },
+   "polished": {
+    "file": "kokoro/kokoro-ff_siwis-polished.mp3",
+    "gen_s": 2.07,
+    "audio_s": 5.1
+   }
+  },
+  "gen_s": 3.88,
+  "audio_s": 9.98,
+  "rtf": 0.388,
+  "status": "ok"
+ },
+ "kokoro-ef_dora": {
+  "id": "kokoro-ef_dora",
+  "engine": "kokoro",
+  "voice": "ef_dora",
+  "voice_name": "ef_dora",
+  "speaker": null,
+  "language_code": "es",
+  "language": "Spanish",
+  "lang": "es",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "lang_code_kokoro": "es",
+  "files": {
+   "plain": "kokoro/kokoro-ef_dora-plain.mp3",
+   "polished": "kokoro/kokoro-ef_dora-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-ef_dora-plain.mp3",
+    "gen_s": 1.57,
+    "audio_s": 4.69
+   },
+   "polished": {
+    "file": "kokoro/kokoro-ef_dora-polished.mp3",
+    "gen_s": 1.7,
+    "audio_s": 4.78
+   }
+  },
+  "gen_s": 3.27,
+  "audio_s": 9.47,
+  "rtf": 0.345,
+  "status": "ok"
+ },
+ "kokoro-if_sara": {
+  "id": "kokoro-if_sara",
+  "engine": "kokoro",
+  "voice": "if_sara",
+  "voice_name": "if_sara",
+  "speaker": null,
+  "language_code": "it",
+  "language": "Italian",
+  "lang": "it",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "lang_code_kokoro": "it",
+  "files": {
+   "plain": "kokoro/kokoro-if_sara-plain.mp3",
+   "polished": "kokoro/kokoro-if_sara-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-if_sara-plain.mp3",
+    "gen_s": 1.86,
+    "audio_s": 5.06
+   },
+   "polished": {
+    "file": "kokoro/kokoro-if_sara-polished.mp3",
+    "gen_s": 1.89,
+    "audio_s": 5.1
+   }
+  },
+  "gen_s": 3.75,
+  "audio_s": 10.15,
+  "rtf": 0.369,
+  "status": "ok"
+ },
+ "kokoro-pf_dora": {
+  "id": "kokoro-pf_dora",
+  "engine": "kokoro",
+  "voice": "pf_dora",
+  "voice_name": "pf_dora",
+  "speaker": null,
+  "language_code": "pt-br",
+  "language": "Portuguese (BR)",
+  "lang": "pt",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "lang_code_kokoro": "pt-br",
+  "files": {
+   "plain": "kokoro/kokoro-pf_dora-plain.mp3",
+   "polished": "kokoro/kokoro-pf_dora-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-pf_dora-plain.mp3",
+    "gen_s": 2.03,
+    "audio_s": 5.85
+   },
+   "polished": {
+    "file": "kokoro/kokoro-pf_dora-polished.mp3",
+    "gen_s": 2.15,
+    "audio_s": 5.91
+   }
+  },
+  "gen_s": 4.18,
+  "audio_s": 11.75,
+  "rtf": 0.355,
+  "status": "ok"
+ },
+ "kokoro-hf_alpha": {
+  "id": "kokoro-hf_alpha",
+  "engine": "kokoro",
+  "voice": "hf_alpha",
+  "voice_name": "hf_alpha",
+  "speaker": null,
+  "language_code": "hi",
+  "language": "Hindi",
+  "lang": "hi",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "lang_code_kokoro": "hi",
+  "files": {
+   "plain": "kokoro/kokoro-hf_alpha-plain.mp3",
+   "polished": "kokoro/kokoro-hf_alpha-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-hf_alpha-plain.mp3",
+    "gen_s": 2.22,
+    "audio_s": 6.19
+   },
+   "polished": {
+    "file": "kokoro/kokoro-hf_alpha-polished.mp3",
+    "gen_s": 2.35,
+    "audio_s": 6.4
+   }
+  },
+  "gen_s": 4.58,
+  "audio_s": 12.59,
+  "rtf": 0.364,
+  "status": "ok"
+ },
+ "kokoro-jf_alpha": {
+  "id": "kokoro-jf_alpha",
+  "engine": "kokoro",
+  "voice": "jf_alpha",
+  "voice_name": "jf_alpha",
+  "speaker": null,
+  "language_code": "ja",
+  "language": "Japanese",
+  "lang": "ja",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "lang_code_kokoro": "ja",
+  "files": {
+   "plain": "kokoro/kokoro-jf_alpha-plain.mp3",
+   "polished": "kokoro/kokoro-jf_alpha-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-jf_alpha-plain.mp3",
+    "gen_s": 7.35,
+    "audio_s": 21.35
+   },
+   "polished": {
+    "file": "kokoro/kokoro-jf_alpha-polished.mp3",
+    "gen_s": 7.84,
+    "audio_s": 22.06
+   }
+  },
+  "gen_s": 15.19,
+  "audio_s": 43.41,
+  "rtf": 0.35,
+  "status": "ok"
+ },
+ "kokoro-zf_xiaobei": {
+  "id": "kokoro-zf_xiaobei",
+  "engine": "kokoro",
+  "voice": "zf_xiaobei",
+  "voice_name": "zf_xiaobei",
+  "speaker": null,
+  "language_code": "cmn",
+  "language": "Chinese (Mandarin)",
+  "lang": "zh",
+  "quality": "v1.0 (82M)",
+  "num_speakers": 1,
+  "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "size_mb": 88.0,
+  "approx": false,
+  "license": "license: apache-2.0 (hexgrad/Kokoro-82M README front matter)",
+  "license_status": "ok",
+  "variants": [
+   "plain",
+   "polished"
+  ],
+  "lang_code_kokoro": "cmn",
+  "files": {
+   "plain": "kokoro/kokoro-zf_xiaobei-plain.mp3",
+   "polished": "kokoro/kokoro-zf_xiaobei-polished.mp3"
+  },
+  "done_variants": {
+   "plain": {
+    "file": "kokoro/kokoro-zf_xiaobei-plain.mp3",
+    "gen_s": 1.95,
+    "audio_s": 5.01
+   },
+   "polished": {
+    "file": "kokoro/kokoro-zf_xiaobei-polished.mp3",
+    "gen_s": 2.16,
+    "audio_s": 5.25
+   }
+  },
+  "gen_s": 4.11,
+  "audio_s": 10.26,
+  "rtf": 0.401,
+  "status": "ok"
+ }
+}
