@@ -1,0 +1,39 @@
+name: voicetest
+on:
+  workflow_dispatch:
+    inputs:
+      max_en:
+        description: "Max English Piper voices"
+        default: "40"
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install --upgrade pip
+          pip install "piper-tts==1.9.2" "kokoro-onnx==0.7.0" soundfile
+      - name: Piper voices
+        run: python tools/alex_voicetest.py build --max-en "${{ inputs.max_en }}"
+      - name: Kokoro voices
+        run: python tools/alex_voicetest.py kokoro
+      - name: Build page
+        run: python tools/alex_voicetest.py html
+      - name: Collect
+        run: |
+          mkdir -p site && cp work/index.html work/voices.json work/results.json site/ 2>/dev/null || true
+          cp -r work/out site/out
+          du -sh site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voicetest-site
+          path: site
+          retention-days: 14
