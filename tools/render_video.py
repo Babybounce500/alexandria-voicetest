@@ -28,7 +28,10 @@ def norm(w):
 
 
 def whisper_words(model, wav):
-    segs, _ = model.transcribe(str(wav), language="en", word_timestamps=True, beam_size=1, vad_filter=False, condition_on_previous_text=False)
+    w16 = pathlib.Path(str(wav) + ".16k.wav")   # eigene Umwandlung: umgeht av.open() von faster-whisper
+    sh("ffmpeg", "-y", "-i", wav, "-ar", 16000, "-ac", 1, w16)
+    audio, _sr = sf.read(str(w16), dtype="float32")
+    segs, _ = model.transcribe(audio, language="en", word_timestamps=True, beam_size=1, vad_filter=False, condition_on_previous_text=False)
     return [(norm(w.word), float(w.start), float(w.end)) for s in segs for w in (s.words or []) if norm(w.word)]
 
 
@@ -113,9 +116,12 @@ def main():
     k = kokoro(ROOT / a.models)
     from faster_whisper import WhisperModel
     wm = WhisperModel(a.whisper, device="cpu", compute_type="int8")
+    failed = 0
     for i in ids:
         try: render(i, k, wm, voices, ROOT / a.out, a.speed)
-        except Exception as e: print("FEHLER", i, str(e)[:500], flush=True)
+        except Exception as e:
+            failed += 1; print("FEHLER", i, str(e)[:500], flush=True)
+    if failed: sys.exit(1)
 
 
 if __name__ == "__main__":
