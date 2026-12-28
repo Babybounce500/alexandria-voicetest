@@ -1,0 +1,74 @@
+[Folie 1]
+Welcome to the deep dive on AI and mathematics. We look at calculating, natural science and research, and we ask one question again and again: can I trust this number? You will see why language models make arithmetic mistakes, which tools fix that, and how to check a result so you can stand behind it. We go through four parts: how AI calculates, how to calculate reliably, natural science, and practice with its limits. At the end there is a checklist for safe results. You do not need to be a mathematician. You need a few good habits, and this module gives them to you.
+
+[Folie 2]
+The core message comes first. A language model predicts likely text. It does not calculate. It writes down calculations that look right, and that is a big difference, because looking right and being right are two separate things. This changes as soon as the model uses a tool: code, a calculator or computer algebra. Then the tool does the arithmetic and the model does the planning and the explaining. So remember four short sentences. The AI plans. The AI explains. A tool calculates. And you check. Whenever a number matters, make sure the second to last sentence is true: a tool, not the model's memory, produced it.
+
+[Folie 3]
+Part one: how AI calculates. We start with the typical weak spots, then we look at what studies report, and then at a risky effect called overconfidence. This part ends with a simple rule of thumb that you can apply in every situation where numbers matter.
+
+[Folie 4]
+Why does AI stumble at arithmetic? Four typical reasons. First, long numbers: the more digits, the more often errors appear, even in plain addition. Second, many steps: a small mistake early on runs through the entire calculation, and everything after it looks tidy but is wrong. Third, rounding and units: intermediate values are rounded, and units get mixed up, for example kilometers and meters. Fourth, word problems: hidden assumptions are set wrongly, such as which year, which tax rate or which unit is meant. And the result still sounds convincing. That is why checking is not optional. Even an easy looking sum deserves a second look when a decision depends on it.
+
+[Folie 5]
+What do studies show? We loosely attribute them and keep the numbers as reported. A preprint from 2026 found that accuracy in addition falls as the numbers get longer, even for top models. Another study from late 2025 found that with a code tool, calculation errors drop but reasoning errors rise, and it calls this tool-induced myopia. A 2024 study found that tools sometimes return wrong results silently. And on the benchmark FrontierMath, with three hundred research problems from Epoch AI, the best models solved under two percent at the start. Current top scores vary by source and version, so look at Epoch AI directly. The practical point: tools help, but they move the risk instead of removing it.
+
+[Folie 6]
+Overconfidence deceives. A wrong answer sounds exactly as convincing as a right one. The model does not hesitate and does not blush. A long, clean calculation path with every step laid out is no proof that the result is correct. In fact, a tidy path can make you lazy about checking. So make it a habit to separate how an answer sounds from whether it is true. Ask yourself one question before you use any figure: what would I do to confirm this number if the model did not exist?
+
+[Folie 7]
+Here is the rule of thumb. The AI plans: it breaks the task into steps and chooses a method. The AI explains: it describes the idea in plain words, which is where language models really shine. A tool calculates: executed code, computer algebra or a spreadsheet does the arithmetic, so nothing depends on the model's guess. And you check: plausibility, units and a second way. These four helpers, code, computer algebra, a spreadsheet and a second way, cover almost every situation in daily work. For example, if you want a loan calculation, ask the AI to set up the formula, let a spreadsheet compute it, and then test the result with a rough estimate in your head.
+
+[Folie 8]
+Part two: calculating reliably. Here we meet the tools: code that runs in a safe environment, computer algebra for exact mathematics, and your own small calculator as an independent cross-check. At the end we learn how two independent ways and a few plausibility questions give you confidence.
+
+[Folie 9]
+Many assistants can run Python code in a protected environment, often called a sandbox. You see both the code and the result, which is a big step forward. In a notebook such as Jupyter or Colab, the whole calculation is traceable, repeatable and saveable. But always read the code. A tool calculates correctly, but only what is in the code. If the code uses the wrong formula or the wrong column, the answer will be exact and wrong. Studies suggest that with tools, errors shift from arithmetic to logic. So check the approach as well as the result. A useful habit: ask the model to explain each line of the code in one sentence before you trust the output.
+
+[Folie 10]
+For exact mathematics, there is computer algebra. Wolfram offers a cloud service for the model context protocol that needs an API key, a connector for Claude, and a local variant with its own engine. Only the queries that the model sends go to Wolfram. SymPy is a free Python library for symbolic mathematics: fractions, equations, derivatives. Its big advantage is exactness. One third stays one third and does not turn into zero point three three three. That matters when rounding errors would add up. Before you rely on Wolfram, read its current prices and terms on their own site, because they change. For most everyday tasks, SymPy inside a notebook is enough.
+
+[Folie 11]
+Here is a small example with SymPy. You import symbols, solve and Rational. The equation x squared minus five x plus six equals zero gives the solutions two and three. Then one third plus one sixth gives exactly one half, and not a decimal that is slightly off. You do not have to write this yourself. Ask the AI to write such code, run it, and show you both code and result. Then the answer is calculated and not guessed. If you are curious, change the numbers and see what happens. That is also a good way to learn: the tool shows you the exact answer, and the AI explains the steps in words.
+
+[Folie 12]
+You can also build your own little calculator, a small web page with JavaScript. It calculates independently of any language model. It has two input fields, a button and a result field. A special number type called BigInt avoids rounding errors with very large whole numbers. This gives you a cross-check that does not depend on the model at all, and you can extend it for fractions, percentages or unit conversions. Ask the AI to write the page for you, then read the few lines of code yourself. It takes about ten minutes, and from then on you have a trusted second opinion for multiplication.
+
+[Folie 13]
+Check on two paths. The model calculates, and a tool calculates independently. If the results differ, that is an alarm. A second model can serve as reviewer, and a spreadsheet as a third test. Then ask plausibility questions. Is the order of magnitude right? If you expect thousands and get millions, something is off. Do the units fit? Does the calculation still work for zero, for one and for very large values? And does it hold when you plug the result back into the original problem? None of this needs advanced mathematics, just a habit. Take thirty seconds for these checks every time a number leaves your desk.
+
+[Folie 14]
+Part three: natural science. We look at physics, chemistry and biology, then statistics, then neuroscience, and then a problem that affects every researcher and student: fabricated sources. Throughout, the same pattern holds. AI explains connections well, while numbers must come from tools and measurements.
+
+[Folie 15]
+In physics, chemistry and biology, units are your best friend. Dimensional analysis catches many errors: if you compute a speed and the units on both sides do not match, something is wrong. Next, report results with a measurement uncertainty and not as a falsely exact number. Saying about twelve plus or minus one is more honest than twelve point three four five. Small measurement errors add up through a calculation, a process called error propagation. Let a tool compute it and check the assumptions behind it. AI is good at explaining relationships. The numbers themselves should come from a tool and from real measurement.
+
+[Folie 16]
+In statistics, AI explains methods well, but it often picks the wrong test when the assumptions are unclear. Does your data follow a normal distribution? Are the groups independent? If you do not say, the model may guess. Second, size and selection of the sample matter, not only the average. An average from ten people tells you much less than the same average from a thousand. Third, save every analysis with code and data, so you or others can repeat it. And one classic misunderstanding: a p-value is not the probability that your hypothesis is true. It is the most common misreading, so keep it in mind.
+
+[Folie 17]
+In neuroscience, AI helps you summarize literature, analyze data and imaging results, and explain unfamiliar terms. Be careful with one popular claim: comparing the brain with an artificial neural network is an analogy, not proof that they work the same way. And medicine needs a clear line. Do not take diagnoses or treatment recommendations from AI answers. They can be wrong while sounding calm and professional. For medical questions, doctors and clinical guidelines count, not a chat window. Use AI to understand a topic and to prepare good questions, and then verify everything with a qualified professional before you act on it.
+
+[Folie 18]
+AI is known for fabricated sources. An early study found that fifty-five percent of the citations from GPT three point five were invented, and eighteen percent for GPT four, in a prompt test with older models. A benchmark with thirteen models reported hallucination rates between fourteen and ninety-five percent, depending on model and subject. An analysis of two and a half million papers suggests more non-existent references since the AI wave, but that is a preprint that is not fully reviewed. The lesson is simple. Check every source yourself: look up the title and the DOI. A citation that looks perfect can still point to nothing at all.
+
+[Folie 19]
+In research, AI is a tool for ideas, literature, code and data. The responsibility stays with the researchers, who sign the paper. Examples such as structure prediction, materials search or proof assistants should be named only with a primary source, not from memory or from a headline. Benchmarks like FrontierMath test research mathematics and are renewed continuously, so a score from last year may already be outdated. What was impossible yesterday may work today. That is why you should always give figures together with a date. When you cite a claim about AI abilities, write down where you found it and when, so a reader can check it later.
+
+[Folie 20]
+Part four: practice and limits. We now turn everything into a routine. You get a workflow in six steps, four prompt patterns for daily use, a list of error sources people rarely think of, and a clear statement about safety and health. Finally, a checklist that you can keep next to your screen.
+
+[Folie 21]
+Here is the workflow in six steps. One: clarify the task, with goal, units and the accuracy you need. Two: name your assumptions. What is taken as given, and which values are estimates? Three: let a tool calculate, using code or computer algebra. Four: cross-check on a second way or with your own calculator. Five: check plausibility, order of magnitude and units. Six: document, and save code, data and version. Why the version? Because a tool or library may behave differently next year, and you want to reproduce what you did. Use this order each time a number matters, and it quickly becomes second nature.
+
+[Folie 22]
+Four prompt patterns cover most everyday needs. First: show every calculation step and the formula used. This makes the reasoning visible so you can spot a wrong step. Second: write Python code, run it, and show code and result. This moves the arithmetic to a tool. Third: state all assumptions and units before you calculate. This catches hidden guesses early. Fourth: check your result on a second way. This builds the cross-check into the answer itself. You can combine them in one message. For instance: state your assumptions, write and run code, then verify on a second way. Save the combination as a template.
+
+[Folie 23]
+Some error sources are easy to overlook. Decimal comma versus decimal point: one thousand two hundred can be read as one point two. Rounding and units, again. Faulty input data. Misleading charts, where a cut axis makes a small change look dramatic. Version and seed: the same code can give different results with a different library version or a different random start value. And technical terms that mean different things in different fields. Finally, the cost of reasoning models that think longer. Remember the old rule: garbage in, garbage out. If the input data is wrong, even the best tool cannot help. So check your data before you check the math.
+
+[Folie 24]
+Now the limits. In medicine, dosage, structural engineering or electrical work, AI does not replace a qualified professional. A wrong number here can hurt people, so do not use a chat answer as the basis for any such decision. Always verify results independently, and ask the relevant expert, a doctor, a pharmacist, a structural engineer or an electrician, to confirm. AI can help you prepare questions and understand explanations, but it cannot take responsibility. That stays with a human being who is qualified and accountable. If a result could affect health or safety, stop and ask an expert.
+
+[Folie 25]
+Here is the checklist. A tool did the calculating, not the model's memory. You have read the code. You ran a second way. Units and order of magnitude are plausible. Sources are verified and data is saved. And where risk is involved, a qualified expert decides. The closing sentence says it all: trust the result only when two independent ways show the same. If you adopt that one habit, you will avoid most of the embarrassing and costly mistakes people make with AI and numbers. Put the list near your workspace and use it for your next calculation. Good luck.
