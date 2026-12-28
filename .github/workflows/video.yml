@@ -7,7 +7,7 @@ on:
         default: ""
       voice:
         description: "Kokoro voice"
-        default: "af_heart"
+        default: "af_heart,am_michael"
 permissions:
   contents: read
 jobs:
@@ -23,7 +23,7 @@ jobs:
         run: |
           sudo apt-get update -y && sudo apt-get install -y ffmpeg espeak-ng
           python -m pip install --upgrade pip
-          pip install "kokoro-onnx==0.7.0" soundfile playwright
+          pip install "kokoro-onnx==0.7.0" soundfile playwright faster-whisper
           python -m playwright install --with-deps chromium
       - name: Kokoro model
         run: |
